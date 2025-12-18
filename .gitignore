@@ -1,0 +1,7 @@
+venv/
+.env
+*.xlsx
+*.pdf
+*.docx
+__pycache__/
+.DS_Store

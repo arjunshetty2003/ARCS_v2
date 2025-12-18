@@ -1,0 +1,182 @@
+{
+    "semester": 3,
+    "section": "A",
+    "room": "LHC 301",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+        {
+            "day": "Monday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "DD&CO",
+                    "teacher": "Dr. Manjula R Chougala (MRC)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "DMS",
+                    "teacher": "Dr. Geetha J"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "MATHS",
+                    "teacher": "Dr. S. Ramprasad (RP)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "DS",
+                    "teacher": "Akshatha Kamath (AKK)"
+                },
+                {
+                    "time": "1:45 PM - 3:35 PM",
+                    "subject": "OOP LAB",
+                    "teacher": "Dr. Rajarajeswari (SRR), Dr. U S, Dr. Manjula R Chougala (MRC)",
+                    "location": "CSE LAB 4"
+                },
+                {
+                    "time": "3:35 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Tuesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "MATHS TUT",
+                    "teacher": "Dr. S. Ramprasad (RP)"
+                },
+                {
+                    "time": "11:05 AM - 12:55 PM",
+                    "subject": "DS LAB",
+                    "teacher": "Akshatha Kamath (AKK), Dr. Geetha J (SCS), V. G. S",
+                    "location": "CSE LAB 1"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "UHV",
+                    "teacher": "Dr. Parkavi A (APK)"
+                },
+                {
+                    "time": "2:40 PM - 3:35 PM",
+                    "subject": "AEC (Unix Shell Programming)",
+                    "teacher": "Dr. Manjula R Chougala (MRC)",
+                    "location": "CSE LAB 4"
+                },
+                {
+                    "time": "3:35 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Wednesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "DMS TUT",
+                    "teacher": "JGR, Dr. Geetha J (SCS)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "OOP",
+                    "teacher": "Dr. Rajarajeswari (SRR)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "UHV",
+                    "teacher": "Dr. Parkavi A (APK)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "MATHS",
+                    "teacher": "Dr. S. Ramprasad (RP)"
+                },
+                {
+                    "time": "2:40 PM - 3:35 PM",
+                    "subject": "DD&CO",
+                    "teacher": "Dr. Manjula R Chougala (MRC)"
+                },
+                {
+                    "time": "3:35 PM - 4:30 PM",
+                    "subject": "DS",
+                    "teacher": "Akshatha Kamath (AKK)"
+                }
+            ]
+        },
+        {
+            "day": "Thursday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "DS",
+                    "teacher": "Akshatha Kamath (AKK)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "OOP",
+                    "teacher": "Dr. Rajarajeswari (SRR)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "DD&CO",
+                    "teacher": "Dr. Manjula R Chougala (MRC)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "MATHS",
+                    "teacher": "Dr. S. Ramprasad (RP)"
+                },
+                {
+                    "time": "1:45 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Friday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "OOP",
+                    "teacher": "Dr. Rajarajeswari (SRR)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "DMS",
+                    "teacher": "Dr. Geetha J"
+                },
+                {
+                    "time": "11:05 AM - 12:55 PM",
+                    "subject": "DD&CO LAB",
+                    "teacher": "Dr. Manjula R Chougala (MRC), ASB, RDF-SHM",
+                    "location": "CSE LAB 4"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "Proctor Meeting"
+                },
+                {
+                    "time": "2:40 PM - 4:30 PM",
+                    "subject": "MAT31 (Lateral Entry)"
+                }
+            ]
+        },
+        {
+            "day": "Saturday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "Partial Delivery"
+                },
+                {
+                    "time": "11:05 AM - 4:30 PM",
+                    "subject": "MAT31 (Lateral Entry)"
+                }
+            ]
+        }
+    ]
+}

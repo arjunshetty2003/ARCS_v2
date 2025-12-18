@@ -1,0 +1,182 @@
+{
+    "semester": 3,
+    "section": "D",
+    "room": "LHC 305",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+        {
+            "day": "Monday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "OOP",
+                    "teacher": "Pradeep Kumar D (DPK)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "DS",
+                    "teacher": "Nandini S B (NSB)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "DMS",
+                    "teacher": "Dr. Seema S (SS)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "DD&CO",
+                    "teacher": "Akshata S. Bhayyar (ASB)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "MATHS",
+                    "teacher": "Dr. Manidipa Pal (MDP)"
+                },
+                {
+                    "time": "2:40 PM - 3:35 PM",
+                    "subject": "AEC (Unix Shell Programming)",
+                    "teacher": "Mamatha A (MA)",
+                    "location": "CSE LAB 1"
+                },
+                {
+                    "time": "3:35 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Tuesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "OOP LAB",
+                    "teacher": "Pradeep Kumar D (DPK), Mamatha A (MA), Nandini S B (NSB)",
+                    "location": "CSE LAB 1"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "MATHS",
+                    "teacher": "Dr. Manidipa Pal (MDP)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "DS",
+                    "teacher": "Nandini S B (NSB)"
+                },
+                {
+                    "time": "1:45 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Wednesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "DD&CO",
+                    "teacher": "Akshata S. Bhayyar (ASB)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "OOP",
+                    "teacher": "Pradeep Kumar D (DPK)"
+                },
+                {
+                    "time": "11:05 AM - 12:55 PM",
+                    "subject": "MATHS TUT",
+                    "teacher": "Dr. Manidipa Pal (MDP)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "DMS",
+                    "teacher": "Dr. Seema S (SS)"
+                },
+                {
+                    "time": "2:40 PM - 3:35 PM",
+                    "subject": "UHV",
+                    "teacher": "Soumya C S (SCS)"
+                },
+                {
+                    "time": "3:35 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Thursday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "DS",
+                    "teacher": "Nandini S B (NSB)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "DD&CO",
+                    "teacher": "Akshata S. Bhayyar (ASB)"
+                },
+                {
+                    "time": "11:05 AM - 12:55 PM",
+                    "subject": "DS LAB",
+                    "teacher": "Nandini S B (NSB), Mamatha A (MA), VGS",
+                    "location": "CSE LAB 1"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "UHV",
+                    "teacher": "Soumya C S (SCS)"
+                },
+                {
+                    "time": "2:40 PM - 4:30 PM",
+                    "subject": "DD&CO LAB",
+                    "teacher": "Akshata S. Bhayyar (ASB), Dr. Manjula R Chougala (MRC), RDF-SHM",
+                    "location": "CSE LAB 4"
+                }
+            ]
+        },
+        {
+            "day": "Friday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "MATHS",
+                    "teacher": "Dr. Manidipa Pal (MDP)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "OOP",
+                    "teacher": "Pradeep Kumar D (DPK)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "DMS TUT",
+                    "teacher": "Dr. Seema S (SS), Soumya C S (SCS)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "Proctor Meeting"
+                },
+                {
+                    "time": "2:40 PM - 4:30 PM",
+                    "subject": "MAT31 (Lateral Entry)"
+                }
+            ]
+        },
+        {
+            "day": "Saturday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "Partial Delivery"
+                },
+                {
+                    "time": "11:05 AM - 4:30 PM",
+                    "subject": "MAT31 (Lateral Entry)"
+                }
+            ]
+        }
+    ]
+}

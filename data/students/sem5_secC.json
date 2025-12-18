@@ -1,0 +1,179 @@
+{
+    "semester": 5,
+    "section": "C",
+    "room": "LHC 208",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+        {
+            "day": "Monday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "DBS LAB",
+                    "teacher": "Akshatha Kamath (AKK), Dr. Sushma B (SB), Veena G S (VGS)",
+                    "location": "CSE LAB 2"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "CNS / SP",
+                    "teacher": "Soumya C S (SCS)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "SE",
+                    "teacher": "Darshana A Naik (DN)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "AIML",
+                    "teacher": "Dr. Sangeetha J (SJ)"
+                },
+                {
+                    "time": "2:40 PM - 3:35 PM",
+                    "subject": "OS",
+                    "teacher": "Darshana A Naik (DN)"
+                },
+                {
+                    "time": "3:35 PM - 4:30 PM",
+                    "subject": "EVS",
+                    "teacher": "Civil Department Faculty"
+                }
+            ]
+        },
+        {
+            "day": "Tuesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "RM & IPR",
+                    "teacher": "Veena G S (VGS)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "DBS",
+                    "teacher": "Akshatha Kamath (AKK)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "OS",
+                    "teacher": "Darshana A Naik (DN)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "SE",
+                    "teacher": "Darshana A Naik (DN)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "CNS / SP",
+                    "teacher": "Soumya C S (SCS)"
+                },
+                {
+                    "time": "2:40 PM - 4:30 PM",
+                    "subject": "AEC – Project Management with Git",
+                    "teacher": "Brunda G (BG)",
+                    "location": "CSE LAB 3"
+                }
+            ]
+        },
+        {
+            "day": "Wednesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "AIML",
+                    "teacher": "Dr. Sangeetha J (SJ)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "OS",
+                    "teacher": "Darshana A Naik (DN)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "CNS / SP",
+                    "teacher": "Soumya C S (SCS)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "DBS",
+                    "teacher": "Akshatha Kamath (AKK)"
+                },
+                {
+                    "time": "1:45 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Thursday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "SE",
+                    "teacher": "Darshana A Naik (DN)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "RM & IPR",
+                    "teacher": "Veena G S (VGS)"
+                },
+                {
+                    "time": "11:05 AM - 12:55 PM",
+                    "subject": "DBS TUT",
+                    "teacher": "Akshatha Kamath (AKK), Dr. Sushma B (SB)"
+                },
+                {
+                    "time": "1:45 PM - 3:35 PM",
+                    "subject": "FSD LAB",
+                    "teacher": "VCD, Mallegowda (MG), Jamuna S Murthy (JSM)",
+                    "location": "CSE LAB 3"
+                },
+                {
+                    "time": "3:35 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Friday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "OS",
+                    "teacher": "Darshana A Naik (DN)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "RM & IPR",
+                    "teacher": "Veena G S (VGS)"
+                },
+                {
+                    "time": "11:05 AM - 12:55 PM",
+                    "subject": "AIML LAB",
+                    "teacher": "Dr. Sangeetha J (SJ), Jamuna S Murthy (JSM)",
+                    "location": "CSE LAB 1"
+                },
+                {
+                    "time": "1:45 PM - 4:30 PM",
+                    "subject": "Proctor–Student Meeting / College–Dept. Activities"
+                }
+            ]
+        },
+        {
+            "day": "Saturday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "Partial Delivery"
+                },
+                {
+                    "time": "11:05 AM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        }
+    ]
+}

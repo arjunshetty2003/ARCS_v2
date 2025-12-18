@@ -1,0 +1,178 @@
+{
+    "semester": 3,
+    "section": "C",
+    "room": "LHC 304",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+        {
+            "day": "Monday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "OOP",
+                    "teacher": "Uzma Sulthana (US)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "DS",
+                    "teacher": "Dr. Sangeetha J (SJ)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "DD&CO",
+                    "teacher": "Dr. Manjula R Chougala (MRC)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "MATHS",
+                    "teacher": "Dr. Bharathi M C (BMC)"
+                },
+                {
+                    "time": "1:45 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Tuesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "UHV",
+                    "teacher": "Dr. Mallegowda (MG)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "DD&CO",
+                    "teacher": "Dr. Manjula R Chougala (MRC)"
+                },
+                {
+                    "time": "11:05 AM - 12:55 PM",
+                    "subject": "OOP LAB",
+                    "teacher": "Uzma Sulthana (US), Mamatha A (MA), Chandrika Prasad (CP)",
+                    "location": "CSE LAB 4"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "AEC (Unix Shell Programming)",
+                    "teacher": "Dr. Chandrika Prasad (CP)",
+                    "location": "CSE LAB 2"
+                },
+                {
+                    "time": "2:40 PM - 3:35 PM",
+                    "subject": "OOP",
+                    "teacher": "Uzma Sulthana (US)"
+                },
+                {
+                    "time": "3:35 PM - 4:30 PM",
+                    "subject": "DS",
+                    "teacher": "Dr. Sangeetha J (SJ)"
+                }
+            ]
+        },
+        {
+            "day": "Wednesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "DMS TUT",
+                    "teacher": "Mamatha A (MA), Uzma Sulthana (US)"
+                },
+                {
+                    "time": "11:05 AM - 12:55 PM",
+                    "subject": "DD&CO LAB",
+                    "teacher": "Dr. Manjula R Chougala (MRC), Akshata S. Bhayyar (ASB), RDF-BD",
+                    "location": "CSE LAB 4"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "MATHS TUT",
+                    "teacher": "Dr. Bharathi M C (BMC)"
+                },
+                {
+                    "time": "2:40 PM - 3:35 PM",
+                    "subject": "UHV",
+                    "teacher": "Dr. Mallegowda (MG)"
+                }
+            ]
+        },
+        {
+            "day": "Thursday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "DD&CO",
+                    "teacher": "Dr. Manjula R Chougala (MRC)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "DS",
+                    "teacher": "Dr. Sangeetha J (SJ)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "MATHS",
+                    "teacher": "Dr. Bharathi M C (BMC)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "OOP",
+                    "teacher": "Uzma Sulthana (US)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "DMS",
+                    "teacher": "Mamatha A (MA)"
+                },
+                {
+                    "time": "2:40 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Friday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "DS LAB",
+                    "teacher": "Dr. Sangeetha J (SJ), Dr. N. S. Babu (NSB), Soumya C S (SCS)",
+                    "location": "CSE LAB 1"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "DMS",
+                    "teacher": "Mamatha A (MA)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "MATHS",
+                    "teacher": "Dr. Bharathi M C (BMC)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "Proctor Meeting"
+                },
+                {
+                    "time": "2:40 PM - 4:30 PM",
+                    "subject": "MAT31 (Lateral Entry)"
+                }
+            ]
+        },
+        {
+            "day": "Saturday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "Partial Delivery"
+                },
+                {
+                    "time": "11:05 AM - 4:30 PM",
+                    "subject": "MAT31 (Lateral Entry)"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,179 @@
+{
+    "semester": 5,
+    "section": "D",
+    "room": "LHC 211",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+        {
+            "day": "Monday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "RM & IPR",
+                    "teacher": "Priya K (PK)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "OS",
+                    "teacher": "Dr. Seema S (SS)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "CNS / SP",
+                    "teacher": "Soumya C S (SCS)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "SE",
+                    "teacher": "Dr. Parkavi A (APK)"
+                },
+                {
+                    "time": "1:45 PM - 3:35 PM",
+                    "subject": "DBS LAB",
+                    "teacher": "Priya K (PK), Akshatha Kamath (AKK), Dr. Seema S (SS)",
+                    "location": "CSE LAB 2"
+                },
+                {
+                    "time": "3:35 PM - 4:30 PM",
+                    "subject": "EVS",
+                    "teacher": "Civil Department Faculty"
+                }
+            ]
+        },
+        {
+            "day": "Tuesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "AIML",
+                    "teacher": "Jamuna S Murthy (JSM)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "OS",
+                    "teacher": "Dr. Seema S (SS)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "RM & IPR",
+                    "teacher": "Priya K (PK)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "DBS",
+                    "teacher": "Dr. Seema S (SS)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "CNS / SP",
+                    "teacher": "Soumya C S (SCS)"
+                },
+                {
+                    "time": "2:40 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Wednesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "DBS TUT",
+                    "teacher": "Dr. Seema S (SS), Akshatha Kamath (AKK)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "CNS / SP",
+                    "teacher": "Soumya C S (SCS)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "AIML",
+                    "teacher": "Jamuna S Murthy (JSM)"
+                },
+                {
+                    "time": "1:45 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Thursday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "OS",
+                    "teacher": "Dr. Seema S (SS)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "DBS",
+                    "teacher": "Dr. Seema S (SS)"
+                },
+                {
+                    "time": "11:05 AM - 12:55 PM",
+                    "subject": "AIML LAB",
+                    "teacher": "Jamuna S Murthy (JSM), Dr. Sangeetha J (SJ)",
+                    "location": "CSE LAB 2"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "SE",
+                    "teacher": "Dr. Parkavi A (APK)"
+                },
+                {
+                    "time": "2:40 PM - 3:35 PM",
+                    "subject": "RM & IPR",
+                    "teacher": "Priya K (PK)"
+                },
+                {
+                    "time": "3:35 PM - 4:30 PM",
+                    "subject": "AEC – Project Management with Git",
+                    "teacher": "Uzma Sulthana (US)",
+                    "location": "CSE LAB 1"
+                }
+            ]
+        },
+        {
+            "day": "Friday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "SE",
+                    "teacher": "Dr. Parkavi A (APK)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "OS",
+                    "teacher": "Dr. Seema S (SS)"
+                },
+                {
+                    "time": "11:05 AM - 12:55 PM",
+                    "subject": "FSD LAB",
+                    "teacher": "Mallegowda (MG), Uzma Sulthana (US), Darshana A Naik (DN)",
+                    "location": "CSE LAB 3"
+                },
+                {
+                    "time": "1:45 PM - 4:30 PM",
+                    "subject": "Proctor–Student Meeting / College–Dept. Activities"
+                }
+            ]
+        },
+        {
+            "day": "Saturday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "Partial Delivery"
+                },
+                {
+                    "time": "11:05 AM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        }
+    ]
+}

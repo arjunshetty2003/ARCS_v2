@@ -1,0 +1,211 @@
+[
+    {
+        "day": "Friday",
+        "semester": 3,
+        "section": "A",
+        "room": "LHC 301",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "OOP",
+                "teacher": "SRR"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "DS",
+                "teacher": "AKK"
+            },
+            {
+                "time": "11:05 AM - 12:55 PM",
+                "subject": "DD&CO LAB / CSE LAB 4",
+                "teacher": "MRC, ASB, TNR"
+            },
+            {
+                "time": "1:45 PM - 2:40 PM",
+                "subject": "PROCTOR MEETING",
+                "teacher": "-"
+            },
+            {
+                "time": "2:40 PM - 4:30 PM",
+                "subject": "MAT31 (Lateral Entry)",
+                "teacher": "-"
+            }
+        ]
+    },
+    {
+        "day": "Friday",
+        "semester": 3,
+        "section": "B",
+        "room": "LHC 303",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "OOP",
+                "teacher": "MA"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "DD&CO",
+                "teacher": "ASB"
+            },
+            {
+                "time": "11:05 AM - 12:00 PM",
+                "subject": "DS",
+                "teacher": "SB"
+            },
+            {
+                "time": "12:00 PM - 12:55 PM",
+                "subject": "UHV",
+                "teacher": "VGS"
+            },
+            {
+                "time": "1:45 PM - 2:40 PM",
+                "subject": "PROCTOR MEETING",
+                "teacher": "-"
+            }
+        ]
+    },
+    {
+        "day": "Friday",
+        "semester": 3,
+        "section": "C",
+        "room": "LHC 304",
+        "schedule": [
+            {
+                "time": "9:00 AM - 10:50 AM",
+                "subject": "DS LAB / CSE LAB 1",
+                "teacher": "SJ, NSB, SCS"
+            },
+            {
+                "time": "11:05 AM - 12:00 PM",
+                "subject": "DMS",
+                "teacher": "MA"
+            },
+            {
+                "time": "12:00 PM - 12:55 PM",
+                "subject": "MATHS",
+                "teacher": "BMC"
+            }
+        ]
+    },
+    {
+        "day": "Friday",
+        "semester": 3,
+        "section": "D",
+        "room": "LHC 305",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "DMS",
+                "teacher": "SS"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "MATHS",
+                "teacher": "MDP"
+            },
+            {
+                "time": "11:05 AM - 12:00 PM",
+                "subject": "OOP",
+                "teacher": "DPK"
+            },
+            {
+                "time": "12:00 PM - 12:55 PM",
+                "subject": "UHV",
+                "teacher": "SCS"
+            }
+        ]
+    },
+    {
+        "day": "Friday",
+        "semester": 5,
+        "section": "A",
+        "room": "LHC 206",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "DBS",
+                "teacher": "SB"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "RM & IPR",
+                "teacher": "TNR"
+            },
+            {
+                "time": "11:05 AM - 12:55 PM",
+                "subject": "AIML LAB / CSE LAB 2",
+                "teacher": "SRR, US"
+            }
+        ]
+    },
+    {
+        "day": "Friday",
+        "semester": 5,
+        "section": "B",
+        "room": "LHC 207",
+        "schedule": [
+            {
+                "time": "9:00 AM - 10:50 AM",
+                "subject": "DBS LAB / CSE LAB 2",
+                "teacher": "DRB, MRC, US"
+            },
+            {
+                "time": "11:05 AM - 12:00 PM",
+                "subject": "OS",
+                "teacher": "APK"
+            },
+            {
+                "time": "12:00 PM - 12:55 PM",
+                "subject": "RM & IPR",
+                "teacher": "PK"
+            }
+        ]
+    },
+    {
+        "day": "Friday",
+        "semester": 5,
+        "section": "C",
+        "room": "LHC 208",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "OS",
+                "teacher": "DN"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "RM & IPR",
+                "teacher": "VGS"
+            },
+            {
+                "time": "11:05 AM - 12:55 PM",
+                "subject": "AIML LAB / CSE LAB 1",
+                "teacher": "SJ, JSM"
+            }
+        ]
+    },
+    {
+        "day": "Friday",
+        "semester": 5,
+        "section": "D",
+        "room": "LHC 211",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "SE",
+                "teacher": "APK"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "RM & IPR",
+                "teacher": "PK"
+            },
+            {
+                "time": "11:05 AM - 12:55 PM",
+                "subject": "DBS TUT",
+                "teacher": "SS, AKK"
+            }
+        ]
+    }
+]

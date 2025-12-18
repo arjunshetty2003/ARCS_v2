@@ -1,0 +1,59 @@
+{
+    "course_faculty_map": [
+        {
+            "course_code": "CS51",
+            "course": "Software Engineering and Modelling (SE)",
+            "faculty": "Darshana A Naik (DN)"
+        },
+        {
+            "course_code": "CS52",
+            "course": "Artificial Intelligence and Machine Learning (AIML)",
+            "faculty": "Dr. S. Rajarajeswari (SRR)"
+        },
+        {
+            "course_code": "CS53",
+            "course": "Database Systems (DBS)",
+            "faculty": "Dr. Sushma B (SB)"
+        },
+        {
+            "course_code": "CS54",
+            "course": "Operating Systems (OS)",
+            "faculty": "Dr. Sangeetha V (SV)"
+        },
+        {
+            "course_code": "CS555",
+            "course": "Cryptography and Network Security (CNS)",
+            "faculty": "Nandini S B (NSB)"
+        },
+        {
+            "course_code": "CSE551",
+            "course": "Secure Programming (SP)",
+            "faculty": "Dr. Shilpa S Choudhari (SSC)"
+        },
+        {
+            "course_code": "CSL56",
+            "course": "Database Laboratory",
+            "faculty": "SB, DRB, TNR"
+        },
+        {
+            "course_code": "CSL57",
+            "course": "Full Stack Development Laboratory",
+            "faculty": "ASB, MG, JSM"
+        },
+        {
+            "course_code": "AL58",
+            "course": "Research Methodology & IPR",
+            "faculty": "Dr. TNR Kumar (TNR)"
+        },
+        {
+            "course_code": "CSAEC510",
+            "course": "AEC – Project Management with Git",
+            "faculty": "Brunda G (BG)"
+        },
+        {
+            "course_code": "HS59",
+            "course": "Environmental Studies (EVS)",
+            "faculty": "Civil Department Faculty"
+        }
+    ]
+}

@@ -1,0 +1,49 @@
+{
+    "course_faculty_map": [
+        {
+            "course_code": "CS31",
+            "course": "Mathematics (Laplace Transforms & Vector Space)",
+            "faculty": "Dr. S. Ramprasad (RP)"
+        },
+        {
+            "course_code": "CS32",
+            "course": "Digital Design & Computer Organization (DD&CO)",
+            "faculty": "Dr. Manjula R Chougala (MRC)"
+        },
+        {
+            "course_code": "CS33",
+            "course": "Data Structures (DS)",
+            "faculty": "Akshatha Kamath (AKK)"
+        },
+        {
+            "course_code": "CS34",
+            "course": "Object Oriented Programming (OOP)",
+            "faculty": "Dr. Rajarajeswari (SRR)"
+        },
+        {
+            "course_code": "CS35",
+            "course": "Discrete Mathematical Structures (DMS)",
+            "faculty": "Dr. Geetha J"
+        },
+        {
+            "course_code": "CSL36",
+            "course": "Data Structures Laboratory",
+            "faculty": "AKK, SCS, VGS"
+        },
+        {
+            "course_code": "CSL37",
+            "course": "Object Oriented Programming Laboratory",
+            "faculty": "SRR, US, MRC"
+        },
+        {
+            "course_code": "UHV38",
+            "course": "Universal Human Values (UHV)",
+            "faculty": "Dr. Parkavi A (APK)"
+        },
+        {
+            "course_code": "CSAEC310",
+            "course": "Ability Enhancement Course – Unix Shell Programming",
+            "faculty": "Dr. Manjula R Chougala (MRC)"
+        }
+    ]
+}

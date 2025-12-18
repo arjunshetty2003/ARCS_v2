@@ -1,0 +1,34 @@
+{
+    "course_faculty_map": [
+        {
+            "course_code": "CS71",
+            "course": "Compiler Design (CD)",
+            "faculty": "Vishwachetan D (VCD)"
+        },
+        {
+            "course_code": "CS72",
+            "course": "Multicore Architecture and Programming (MAP)",
+            "faculty": "Dr. Mallegowda M (MG)"
+        },
+        {
+            "course_code": "CSE734",
+            "course": "Storage Area Networks (SAN)",
+            "faculty": "Brunda G (BG)"
+        },
+        {
+            "course_code": "CSOE10",
+            "course": "Institutional Open Elective – Introduction to Big Data Analytics (OE)",
+            "faculty": "Dr. Ganeshayya Shidaganti (GIS)"
+        },
+        {
+            "course_code": "CSL74",
+            "course": "Microservices Laboratory",
+            "faculty": "JGR, BG, US"
+        },
+        {
+            "course_code": "CSL75",
+            "course": "Skill Enhancement Lab – Generative AI Application Lab",
+            "faculty": "SJ, VCD, DPK, CP"
+        }
+    ]
+}

@@ -1,0 +1,179 @@
+{
+    "semester": 5,
+    "section": "B",
+    "room": "LHC 207",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+        {
+            "day": "Monday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "AIML",
+                    "teacher": "Jamuna S Murthy (JSM)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "SE",
+                    "teacher": "Dr. TNR Kumar (TNR)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "CNS / SP",
+                    "teacher": "Dr. Sangeetha V (SV)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "RM & IPR",
+                    "teacher": "Priya K (PK)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "DBS TUT",
+                    "teacher": "Dr. Dayananda R B (DRB), Pradeep Kumar D (DPK)"
+                },
+                {
+                    "time": "3:35 PM - 4:30 PM",
+                    "subject": "EVS",
+                    "teacher": "Civil Department Faculty"
+                }
+            ]
+        },
+        {
+            "day": "Tuesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "SE",
+                    "teacher": "Dr. TNR Kumar (TNR)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "DBS",
+                    "teacher": "Dr. Dayananda R B (DRB)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "OS",
+                    "teacher": "Dr. Parkavi A (APK)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "AIML",
+                    "teacher": "Jamuna S Murthy (JSM)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "CNS / SP",
+                    "teacher": "Dr. Sangeetha V (SV)"
+                },
+                {
+                    "time": "2:40 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Wednesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "RM & IPR",
+                    "teacher": "Priya K (PK)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "OS",
+                    "teacher": "Dr. Parkavi A (APK)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "CNS / SP",
+                    "teacher": "Dr. Sangeetha V (SV)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "SE",
+                    "teacher": "Dr. TNR Kumar (TNR)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "AEC – Project Management with Git",
+                    "teacher": "Uzma Sulthana (US)",
+                    "location": "CSE LAB 2"
+                },
+                {
+                    "time": "2:40 PM - 4:30 PM",
+                    "subject": "AIML LAB",
+                    "teacher": "Jamuna S Murthy (JSM), Priya K (PK)",
+                    "location": "CSE LAB 2"
+                }
+            ]
+        },
+        {
+            "day": "Thursday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "DBS",
+                    "teacher": "Dr. Dayananda R B (DRB)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "OS",
+                    "teacher": "Dr. Parkavi A (APK)"
+                },
+                {
+                    "time": "11:05 AM - 12:55 PM",
+                    "subject": "FSD LAB",
+                    "teacher": "JGR, Akshata S. Bhayyar (ASB), Chandrika Prasad (CP)",
+                    "location": "CSE LAB 3"
+                },
+                {
+                    "time": "1:45 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Friday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "DBS LAB",
+                    "teacher": "Dr. Dayananda R B (DRB), Dr. Manjula R Chougala (MRC), Brunda G (BG)",
+                    "location": "CSE LAB 2"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "OS",
+                    "teacher": "Dr. Parkavi A (APK)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "RM & IPR",
+                    "teacher": "Priya K (PK)"
+                },
+                {
+                    "time": "1:45 PM - 4:30 PM",
+                    "subject": "Proctor–Student Meeting / College–Dept. Activities"
+                }
+            ]
+        },
+        {
+            "day": "Saturday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "Partial Delivery"
+                },
+                {
+                    "time": "11:05 AM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        }
+    ]
+}

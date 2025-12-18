@@ -1,0 +1,153 @@
+{
+    "semester": 7,
+    "section": "B",
+    "room": "ESB 223",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+        {
+            "day": "Monday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "Skill Enhancement TUT",
+                    "teacher": "Vishwachetan D (VCD), Darshana A Naik (DN)",
+                    "location": "CSE LAB 3"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "MAP",
+                    "teacher": "Dr. Mallegowda M (MG)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "CD",
+                    "teacher": "Vishwachetan D (VCD)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "OE",
+                    "teacher": "Dr. Ganeshayya Shidaganti (GIS)"
+                },
+                {
+                    "time": "2:40 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Tuesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "Microservices LAB",
+                    "teacher": "JGR, Brunda G (BG), Uzma Sulthana (US)",
+                    "location": "CSE LAB 3"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "SAN",
+                    "teacher": "Dr. Monica R. Muddada (MRC)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "CD",
+                    "teacher": "Vishwachetan D (VCD)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "OE",
+                    "teacher": "Dr. Ganeshayya Shidaganti (GIS)"
+                },
+                {
+                    "time": "2:40 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Wednesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "MAP TUT",
+                    "teacher": "Dr. Mallegowda M (MG), PN",
+                    "location": "CSE LAB 4"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "SAN",
+                    "teacher": "Dr. Monica R. Muddada (MRC)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "CD",
+                    "teacher": "Vishwachetan D (VCD)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "OE",
+                    "teacher": "Dr. Ganeshayya Shidaganti (GIS)"
+                },
+                {
+                    "time": "2:40 PM - 4:30 PM",
+                    "subject": "Skill Enhancement LAB",
+                    "teacher": "Vishwachetan D (VCD), Darshana A Naik (DN), Dr. Sangeetha V (SV)",
+                    "location": "CSE LAB 3"
+                }
+            ]
+        },
+        {
+            "day": "Thursday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "CD LAB",
+                    "teacher": "Vishwachetan D (VCD), Uzma Sulthana (US)",
+                    "location": "CSE LAB 3"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "SAN",
+                    "teacher": "Dr. Monica R. Muddada (MRC)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "MAP",
+                    "teacher": "Dr. Mallegowda M (MG)"
+                },
+                {
+                    "time": "1:45 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Friday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 12:55 PM",
+                    "subject": "Industry Talk / Training"
+                },
+                {
+                    "time": "1:45 PM - 4:30 PM",
+                    "subject": "Proctor–Student Meeting / College–Dept. Activities"
+                }
+            ]
+        },
+        {
+            "day": "Saturday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "Partial Delivery"
+                },
+                {
+                    "time": "11:05 AM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        }
+    ]
+}

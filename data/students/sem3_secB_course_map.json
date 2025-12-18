@@ -1,0 +1,49 @@
+{
+    "course_faculty_map": [
+        {
+            "course_code": "CS31",
+            "course": "Mathematics (Laplace Transforms & Vector Spaces)",
+            "faculty": "Dr. S. Suresh Babu (RSB)"
+        },
+        {
+            "course_code": "CS32",
+            "course": "Digital Design and Computer Organization (DD&CO)",
+            "faculty": "Akshata S. Bhayyar (ASB)"
+        },
+        {
+            "course_code": "CS33",
+            "course": "Data Structures (DS)",
+            "faculty": "Dr. Sushma B (SB)"
+        },
+        {
+            "course_code": "CS34",
+            "course": "Object Oriented Programming (OOP)",
+            "faculty": "Mamatha A (MA)"
+        },
+        {
+            "course_code": "CS35",
+            "course": "Discrete Mathematical Structures (DMS)",
+            "faculty": "Soumya C S (SCS)"
+        },
+        {
+            "course_code": "CSL36",
+            "course": "Data Structures Laboratory",
+            "faculty": "SB, NSB, VGS"
+        },
+        {
+            "course_code": "CSL37",
+            "course": "Object Oriented Programming Laboratory",
+            "faculty": "MA, DPK, PK"
+        },
+        {
+            "course_code": "UHV38",
+            "course": "Universal Human Value Course (UHV)",
+            "faculty": "VGS"
+        },
+        {
+            "course_code": "CSAEC310",
+            "course": "Ability Enhancement Course – Unix Shell Programming",
+            "faculty": "Priya K (PK)"
+        }
+    ]
+}

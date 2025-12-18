@@ -1,0 +1,84 @@
+[
+    {
+        "day": "Saturday",
+        "semester": 3,
+        "section": "A",
+        "room": "LHC 301",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "AEC / CSE LAB 1",
+                "teacher": "CP"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "DS",
+                "teacher": "AKK"
+            },
+            {
+                "time": "11:05 AM - 4:30 PM",
+                "subject": "MAT31 (Lateral Entry)",
+                "teacher": "-"
+            }
+        ]
+    },
+    {
+        "day": "Saturday",
+        "semester": 3,
+        "section": "B",
+        "room": "LHC 303",
+        "schedule": [
+            {
+                "time": "9:00 AM - 10:50 AM",
+                "subject": "DMS TUT",
+                "teacher": "SCS, VGS"
+            },
+            {
+                "time": "11:05 AM - 4:30 PM",
+                "subject": "MAT31 (Lateral Entry)",
+                "teacher": "-"
+            }
+        ]
+    },
+    {
+        "day": "Saturday",
+        "semester": 3,
+        "section": "C",
+        "room": "LHC 304",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "DS",
+                "teacher": "SJ"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "UHV",
+                "teacher": "MG"
+            },
+            {
+                "time": "11:05 AM - 4:30 PM",
+                "subject": "MAT31 (Lateral Entry)",
+                "teacher": "-"
+            }
+        ]
+    },
+    {
+        "day": "Saturday",
+        "semester": 3,
+        "section": "D",
+        "room": "LHC 305",
+        "schedule": [
+            {
+                "time": "9:00 AM - 10:50 AM",
+                "subject": "DD&CO LAB / CSE LAB 4",
+                "teacher": "ASB, MRC, JSM"
+            },
+            {
+                "time": "11:05 AM - 4:30 PM",
+                "subject": "MAT31 (Lateral Entry)",
+                "teacher": "-"
+            }
+        ]
+    }
+]

@@ -1,0 +1,3622 @@
+[
+  {
+    "semester": 3,
+    "section": "A",
+    "usn": "1AR24CS001",
+    "name": "Student A1",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Space)",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design & Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Values (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "A",
+    "usn": "1AR24CS002",
+    "name": "Student A2",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Space)",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design & Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 8,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Values (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "A",
+    "usn": "1AR24CS003",
+    "name": "Student A3",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Space)",
+        "exam_type": "CIE 1",
+        "cie_marks": 7,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design & Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 20,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Values (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "A",
+    "usn": "1AR24CS004",
+    "name": "Student A4",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Space)",
+        "exam_type": "CIE 1",
+        "cie_marks": 1,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design & Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 9,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Values (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "A",
+    "usn": "1AR24CS005",
+    "name": "Student A5",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Space)",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design & Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 20,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Values (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "B",
+    "usn": "1AR24CS006",
+    "name": "Student B1",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 8,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 21,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 19,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 6,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "B",
+    "usn": "1AR24CS007",
+    "name": "Student B2",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 7,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 26,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 9,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 8,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "B",
+    "usn": "1AR24CS008",
+    "name": "Student B3",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 7,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 21,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 3,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 7,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 3,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 20,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "B",
+    "usn": "1AR24CS009",
+    "name": "Student B4",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 6,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 9,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 26,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "B",
+    "usn": "1AR24CS010",
+    "name": "Student B5",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 6,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 9,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "C",
+    "usn": "1AR24CS011",
+    "name": "Student C1",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 1,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 19,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 4,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 19,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "C",
+    "usn": "1AR24CS012",
+    "name": "Student C2",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 7,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 20,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "C",
+    "usn": "1AR24CS013",
+    "name": "Student C3",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 20,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 8,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 7,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "C",
+    "usn": "1AR24CS014",
+    "name": "Student C4",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 8,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "C",
+    "usn": "1AR24CS015",
+    "name": "Student C5",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 20,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 21,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 8,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 4,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "D",
+    "usn": "1AR24CS016",
+    "name": "Student D1",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 26,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "D",
+    "usn": "1AR24CS017",
+    "name": "Student D2",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 6,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 4,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "D",
+    "usn": "1AR24CS018",
+    "name": "Student D3",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 19,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 1,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "D",
+    "usn": "1AR24CS019",
+    "name": "Student D4",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 2,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 1,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 6,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "D",
+    "usn": "1AR24CS020",
+    "name": "Student D5",
+    "courses": [
+      {
+        "course_code": "CS31",
+        "course_name": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "exam_type": "CIE 1",
+        "cie_marks": 1,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS32",
+        "course_name": "Digital Design and Computer Organization (DD&CO)",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS33",
+        "course_name": "Data Structures (DS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS34",
+        "course_name": "Object Oriented Programming (OOP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 19,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS35",
+        "course_name": "Discrete Mathematical Structures (DMS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 1,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL36",
+        "course_name": "Data Structures Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL37",
+        "course_name": "Object Oriented Programming Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      },
+      {
+        "course_code": "UHV38",
+        "course_name": "Universal Human Value Course (UHV)",
+        "exam_type": "CIE 1",
+        "cie_marks": 1,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC310",
+        "course_name": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "A",
+    "usn": "1AR23CS001",
+    "name": "Student A1",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 20,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 8,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 26,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "A",
+    "usn": "1AR23CS002",
+    "name": "Student A2",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 4,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 4,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 26,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 1,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "A",
+    "usn": "1AR23CS003",
+    "name": "Student A3",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 20,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 2,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 6,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "A",
+    "usn": "1AR23CS004",
+    "name": "Student A4",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 1,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 21,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 6,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 26,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "A",
+    "usn": "1AR23CS005",
+    "name": "Student A5",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 21,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 6,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 19,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "B",
+    "usn": "1AR23CS006",
+    "name": "Student B1",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 4,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 1,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 19,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "B",
+    "usn": "1AR23CS007",
+    "name": "Student B2",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 8,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 19,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 6,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 20,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "B",
+    "usn": "1AR23CS008",
+    "name": "Student B3",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 26,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 8,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "B",
+    "usn": "1AR23CS009",
+    "name": "Student B4",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 21,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 19,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 7,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "B",
+    "usn": "1AR23CS010",
+    "name": "Student B5",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 2,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 3,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "C",
+    "usn": "1AR23CS011",
+    "name": "Student C1",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 21,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "C",
+    "usn": "1AR23CS012",
+    "name": "Student C2",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 2,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 8,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "C",
+    "usn": "1AR23CS013",
+    "name": "Student C3",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 20,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 7,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 2,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 4,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "C",
+    "usn": "1AR23CS014",
+    "name": "Student C4",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 3,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 21,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 7,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "C",
+    "usn": "1AR23CS015",
+    "name": "Student C5",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 6,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 7,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 8,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "D",
+    "usn": "1AR23CS016",
+    "name": "Student D1",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 3,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 19,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 19,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 1,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "D",
+    "usn": "1AR23CS017",
+    "name": "Student D2",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 4,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "D",
+    "usn": "1AR23CS018",
+    "name": "Student D3",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 2,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 19,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "D",
+    "usn": "1AR23CS019",
+    "name": "Student D4",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 20,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 4,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "D",
+    "usn": "1AR23CS020",
+    "name": "Student D5",
+    "courses": [
+      {
+        "course_code": "CS51",
+        "course_name": "Software Engineering and Modelling (SE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS52",
+        "course_name": "Artificial Intelligence and Machine Learning (AIML)",
+        "exam_type": "CIE 1",
+        "cie_marks": 4,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS53",
+        "course_name": "Database Systems (DBS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS54",
+        "course_name": "Operating Systems (OS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE555",
+        "course_name": "Cryptography and Network Security (CNS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE551",
+        "course_name": "Secure Programming (SP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 11,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL56",
+        "course_name": "Database Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 21,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL57",
+        "course_name": "Full Stack Development Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "AL58",
+        "course_name": "Research Methodology & IPR",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSAEC510",
+        "course_name": "AEC \u2013 Project Management with Git",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "HS59",
+        "course_name": "Environmental Studies (EVS)",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 7,
+    "section": "A",
+    "usn": "1AR22CS001",
+    "name": "Student A1",
+    "courses": [
+      {
+        "course_code": "CS71",
+        "course_name": "Compiler Design (CD)",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS72",
+        "course_name": "Multicore Architecture and Programming (MAP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE734",
+        "course_name": "Storage Area Networks (SAN)",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSOE10",
+        "course_name": "Institutional Open Elective \u2013 Introduction to Big Data Analytics (OE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 26,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL74",
+        "course_name": "Microservices Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL75",
+        "course_name": "Skill Enhancement Lab \u2013 Generative AI Application Lab",
+        "exam_type": "CIE 1",
+        "cie_marks": 23,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 7,
+    "section": "A",
+    "usn": "1AR22CS002",
+    "name": "Student A2",
+    "courses": [
+      {
+        "course_code": "CS71",
+        "course_name": "Compiler Design (CD)",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS72",
+        "course_name": "Multicore Architecture and Programming (MAP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE734",
+        "course_name": "Storage Area Networks (SAN)",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSOE10",
+        "course_name": "Institutional Open Elective \u2013 Introduction to Big Data Analytics (OE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL74",
+        "course_name": "Microservices Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 20,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL75",
+        "course_name": "Skill Enhancement Lab \u2013 Generative AI Application Lab",
+        "exam_type": "CIE 1",
+        "cie_marks": 2,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 7,
+    "section": "A",
+    "usn": "1AR22CS003",
+    "name": "Student A3",
+    "courses": [
+      {
+        "course_code": "CS71",
+        "course_name": "Compiler Design (CD)",
+        "exam_type": "CIE 1",
+        "cie_marks": 14,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS72",
+        "course_name": "Multicore Architecture and Programming (MAP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE734",
+        "course_name": "Storage Area Networks (SAN)",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSOE10",
+        "course_name": "Institutional Open Elective \u2013 Introduction to Big Data Analytics (OE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL74",
+        "course_name": "Microservices Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL75",
+        "course_name": "Skill Enhancement Lab \u2013 Generative AI Application Lab",
+        "exam_type": "CIE 1",
+        "cie_marks": 17,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 7,
+    "section": "A",
+    "usn": "1AR22CS004",
+    "name": "Student A4",
+    "courses": [
+      {
+        "course_code": "CS71",
+        "course_name": "Compiler Design (CD)",
+        "exam_type": "CIE 1",
+        "cie_marks": 5,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS72",
+        "course_name": "Multicore Architecture and Programming (MAP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 20,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE734",
+        "course_name": "Storage Area Networks (SAN)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSOE10",
+        "course_name": "Institutional Open Elective \u2013 Introduction to Big Data Analytics (OE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL74",
+        "course_name": "Microservices Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL75",
+        "course_name": "Skill Enhancement Lab \u2013 Generative AI Application Lab",
+        "exam_type": "CIE 1",
+        "cie_marks": 30,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 7,
+    "section": "A",
+    "usn": "1AR22CS005",
+    "name": "Student A5",
+    "courses": [
+      {
+        "course_code": "CS71",
+        "course_name": "Compiler Design (CD)",
+        "exam_type": "CIE 1",
+        "cie_marks": 10,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS72",
+        "course_name": "Multicore Architecture and Programming (MAP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE734",
+        "course_name": "Storage Area Networks (SAN)",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSOE10",
+        "course_name": "Institutional Open Elective \u2013 Introduction to Big Data Analytics (OE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 26,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL74",
+        "course_name": "Microservices Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL75",
+        "course_name": "Skill Enhancement Lab \u2013 Generative AI Application Lab",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 7,
+    "section": "B",
+    "usn": "1AR22CS006",
+    "name": "Student B1",
+    "courses": [
+      {
+        "course_code": "CS71",
+        "course_name": "Compiler Design (CD)",
+        "exam_type": "CIE 1",
+        "cie_marks": 18,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS72",
+        "course_name": "Multicore Architecture and Programming (MAP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE734",
+        "course_name": "Storage Area Networks (SAN)",
+        "exam_type": "CIE 1",
+        "cie_marks": 0,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSOE10",
+        "course_name": "Institutional Open Elective \u2013 Introduction to Big Data Analytics (OE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL74",
+        "course_name": "Microservices Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 21,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL75",
+        "course_name": "Skill Enhancement Lab \u2013 Generative AI Application Lab",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 7,
+    "section": "B",
+    "usn": "1AR22CS007",
+    "name": "Student B2",
+    "courses": [
+      {
+        "course_code": "CS71",
+        "course_name": "Compiler Design (CD)",
+        "exam_type": "CIE 1",
+        "cie_marks": 19,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS72",
+        "course_name": "Multicore Architecture and Programming (MAP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 6,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE734",
+        "course_name": "Storage Area Networks (SAN)",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSOE10",
+        "course_name": "Institutional Open Elective \u2013 Introduction to Big Data Analytics (OE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 21,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL74",
+        "course_name": "Microservices Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 27,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL75",
+        "course_name": "Skill Enhancement Lab \u2013 Generative AI Application Lab",
+        "exam_type": "CIE 1",
+        "cie_marks": 16,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 7,
+    "section": "B",
+    "usn": "1AR22CS008",
+    "name": "Student B3",
+    "courses": [
+      {
+        "course_code": "CS71",
+        "course_name": "Compiler Design (CD)",
+        "exam_type": "CIE 1",
+        "cie_marks": 28,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS72",
+        "course_name": "Multicore Architecture and Programming (MAP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 21,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE734",
+        "course_name": "Storage Area Networks (SAN)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSOE10",
+        "course_name": "Institutional Open Elective \u2013 Introduction to Big Data Analytics (OE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL74",
+        "course_name": "Microservices Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 22,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL75",
+        "course_name": "Skill Enhancement Lab \u2013 Generative AI Application Lab",
+        "exam_type": "CIE 1",
+        "cie_marks": 20,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 7,
+    "section": "B",
+    "usn": "1AR22CS009",
+    "name": "Student B4",
+    "courses": [
+      {
+        "course_code": "CS71",
+        "course_name": "Compiler Design (CD)",
+        "exam_type": "CIE 1",
+        "cie_marks": 24,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS72",
+        "course_name": "Multicore Architecture and Programming (MAP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE734",
+        "course_name": "Storage Area Networks (SAN)",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSOE10",
+        "course_name": "Institutional Open Elective \u2013 Introduction to Big Data Analytics (OE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 13,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL74",
+        "course_name": "Microservices Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 25,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL75",
+        "course_name": "Skill Enhancement Lab \u2013 Generative AI Application Lab",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      }
+    ]
+  },
+  {
+    "semester": 7,
+    "section": "B",
+    "usn": "1AR22CS010",
+    "name": "Student B5",
+    "courses": [
+      {
+        "course_code": "CS71",
+        "course_name": "Compiler Design (CD)",
+        "exam_type": "CIE 1",
+        "cie_marks": 12,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CS72",
+        "course_name": "Multicore Architecture and Programming (MAP)",
+        "exam_type": "CIE 1",
+        "cie_marks": 26,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSE734",
+        "course_name": "Storage Area Networks (SAN)",
+        "exam_type": "CIE 1",
+        "cie_marks": 4,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSOE10",
+        "course_name": "Institutional Open Elective \u2013 Introduction to Big Data Analytics (OE)",
+        "exam_type": "CIE 1",
+        "cie_marks": 15,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL74",
+        "course_name": "Microservices Laboratory",
+        "exam_type": "CIE 1",
+        "cie_marks": 29,
+        "max_marks": 30
+      },
+      {
+        "course_code": "CSL75",
+        "course_name": "Skill Enhancement Lab \u2013 Generative AI Application Lab",
+        "exam_type": "CIE 1",
+        "cie_marks": 7,
+        "max_marks": 30
+      }
+    ]
+  }
+]

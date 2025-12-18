@@ -1,0 +1,59 @@
+{
+    "course_faculty_map": [
+        {
+            "course_code": "CS51",
+            "course": "Software Engineering and Modelling (SE)",
+            "faculty": "Dr. TNR Kumar (TNR)"
+        },
+        {
+            "course_code": "CS52",
+            "course": "Artificial Intelligence and Machine Learning (AIML)",
+            "faculty": "Jamuna S Murthy (JSM)"
+        },
+        {
+            "course_code": "CS53",
+            "course": "Database Systems (DBS)",
+            "faculty": "Dr. Dayananda R B (DRB)"
+        },
+        {
+            "course_code": "CS54",
+            "course": "Operating Systems (OS)",
+            "faculty": "Dr. Parkavi A (APK)"
+        },
+        {
+            "course_code": "CSE555",
+            "course": "Cryptography and Network Security (CNS)",
+            "faculty": "Dr. Sangeetha V (SV)"
+        },
+        {
+            "course_code": "CSE551",
+            "course": "Secure Programming (SP)",
+            "faculty": "Dr. Shilpa S Choudhari (SSC)"
+        },
+        {
+            "course_code": "CSL56",
+            "course": "Database Laboratory",
+            "faculty": "DRB, MRC, BG"
+        },
+        {
+            "course_code": "CSL57",
+            "course": "Full Stack Development Laboratory",
+            "faculty": "JGR, ASB, CP"
+        },
+        {
+            "course_code": "AL58",
+            "course": "Research Methodology & IPR",
+            "faculty": "Priya K (PK)"
+        },
+        {
+            "course_code": "CSAEC510",
+            "course": "AEC – Project Management with Git",
+            "faculty": "Uzma Sulthana (US)"
+        },
+        {
+            "course_code": "HS59",
+            "course": "Environmental Studies (EVS)",
+            "faculty": "Civil Department Faculty"
+        }
+    ]
+}

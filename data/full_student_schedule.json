@@ -1,0 +1,1756 @@
+[
+  {
+    "semester": 3,
+    "section": "A",
+    "room": "LHC 301",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+      {
+        "day": "Monday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "DD&CO",
+            "teacher": "Dr. Manjula R Chougala (MRC)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "DMS",
+            "teacher": "Dr. Geetha J"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "MATHS",
+            "teacher": "Dr. S. Ramprasad (RP)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "DS",
+            "teacher": "Akshatha Kamath (AKK)"
+          },
+          {
+            "time": "1:45 PM - 3:35 PM",
+            "subject": "OOP LAB",
+            "teacher": "Dr. Rajarajeswari (SRR), Dr. U S, Dr. Manjula R Chougala (MRC)",
+            "location": "CSE LAB 4"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Tuesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "MATHS TUT",
+            "teacher": "Dr. S. Ramprasad (RP)"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "DS LAB",
+            "teacher": "Akshatha Kamath (AKK), Dr. Geetha J (SCS), V. G. S",
+            "location": "CSE LAB 1"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "UHV",
+            "teacher": "Dr. Parkavi A (APK)"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "AEC (Unix Shell Programming)",
+            "teacher": "Dr. Manjula R Chougala (MRC)",
+            "location": "CSE LAB 4"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "DMS TUT",
+            "teacher": "JGR, Dr. Geetha J (SCS)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "OOP",
+            "teacher": "Dr. Rajarajeswari (SRR)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "UHV",
+            "teacher": "Dr. Parkavi A (APK)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "MATHS",
+            "teacher": "Dr. S. Ramprasad (RP)"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "DD&CO",
+            "teacher": "Dr. Manjula R Chougala (MRC)"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "DS",
+            "teacher": "Akshatha Kamath (AKK)"
+          }
+        ]
+      },
+      {
+        "day": "Thursday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "DS",
+            "teacher": "Akshatha Kamath (AKK)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "OOP",
+            "teacher": "Dr. Rajarajeswari (SRR)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "DD&CO",
+            "teacher": "Dr. Manjula R Chougala (MRC)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "MATHS",
+            "teacher": "Dr. S. Ramprasad (RP)"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Friday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "OOP",
+            "teacher": "Dr. Rajarajeswari (SRR)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "DMS",
+            "teacher": "Dr. Geetha J"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "DD&CO LAB",
+            "teacher": "Dr. Manjula R Chougala (MRC), ASB, RDF-SHM",
+            "location": "CSE LAB 4"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "Proctor Meeting"
+          },
+          {
+            "time": "2:40 PM - 4:30 PM",
+            "subject": "MAT31 (Lateral Entry)"
+          }
+        ]
+      },
+      {
+        "day": "Saturday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "Partial Delivery"
+          },
+          {
+            "time": "11:05 AM - 4:30 PM",
+            "subject": "MAT31 (Lateral Entry)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "B",
+    "room": "LHC 303",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+      {
+        "day": "Monday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "DD&CO LAB",
+            "teacher": "Akshata S. Bhayyar (ASB), Dr. Parkavi A (APK), RDF-BD",
+            "location": "CSE LAB 4"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "OOP",
+            "teacher": "Mamatha A (MA)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "DS",
+            "teacher": "Dr. Sushma B (SB)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "MATHS",
+            "teacher": "Dr. S. Suresh Babu (RSB)"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "DMS TUT",
+            "teacher": "Soumya C S (SCS), Dr. N. S. Babu (NSB)"
+          }
+        ]
+      },
+      {
+        "day": "Tuesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "DMS",
+            "teacher": "Soumya C S (SCS)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "MATHS TUT",
+            "teacher": "Dr. S. Suresh Babu (RSB)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "DD&CO",
+            "teacher": "Akshata S. Bhayyar (ASB)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "DS",
+            "teacher": "Dr. Sushma B (SB)"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "AEC (Unix Shell Programming)",
+            "teacher": "Priya K (PK)",
+            "location": "CSE LAB 1"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "DS LAB",
+            "teacher": "Dr. Sushma B (SB), Dr. N. S. Babu (NSB), VGS",
+            "location": "CSE LAB 1"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "OOP",
+            "teacher": "Mamatha A (MA)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "UHV",
+            "teacher": "VGS"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "MATHS",
+            "teacher": "Dr. S. Suresh Babu (RSB)"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "DD&CO",
+            "teacher": "Akshata S. Bhayyar (ASB)"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Thursday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "MATHS",
+            "teacher": "Dr. S. Suresh Babu (RSB)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "DMS",
+            "teacher": "Soumya C S (SCS)"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "OOP LAB",
+            "teacher": "Mamatha A (MA), DPK, Priya K (PK)",
+            "location": "CSE LAB 4"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Friday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "OOP",
+            "teacher": "Mamatha A (MA)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "DD&CO",
+            "teacher": "Akshata S. Bhayyar (ASB)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "DS",
+            "teacher": "Dr. Sushma B (SB)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "UHV",
+            "teacher": "VGS"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "Proctor Meeting"
+          },
+          {
+            "time": "2:40 PM - 4:30 PM",
+            "subject": "MAT31 (Lateral Entry)"
+          }
+        ]
+      },
+      {
+        "day": "Saturday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "Partial Delivery"
+          },
+          {
+            "time": "11:05 AM - 4:30 PM",
+            "subject": "MAT31 (Lateral Entry)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "C",
+    "room": "LHC 304",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+      {
+        "day": "Monday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "OOP",
+            "teacher": "Uzma Sulthana (US)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "DS",
+            "teacher": "Dr. Sangeetha J (SJ)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "DD&CO",
+            "teacher": "Dr. Manjula R Chougala (MRC)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "MATHS",
+            "teacher": "Dr. Bharathi M C (BMC)"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Tuesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "UHV",
+            "teacher": "Dr. Mallegowda (MG)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "DD&CO",
+            "teacher": "Dr. Manjula R Chougala (MRC)"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "OOP LAB",
+            "teacher": "Uzma Sulthana (US), Mamatha A (MA), Chandrika Prasad (CP)",
+            "location": "CSE LAB 4"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "AEC (Unix Shell Programming)",
+            "teacher": "Dr. Chandrika Prasad (CP)",
+            "location": "CSE LAB 2"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "OOP",
+            "teacher": "Uzma Sulthana (US)"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "DS",
+            "teacher": "Dr. Sangeetha J (SJ)"
+          }
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "DMS TUT",
+            "teacher": "Mamatha A (MA), Uzma Sulthana (US)"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "DD&CO LAB",
+            "teacher": "Dr. Manjula R Chougala (MRC), Akshata S. Bhayyar (ASB), RDF-BD",
+            "location": "CSE LAB 4"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "MATHS TUT",
+            "teacher": "Dr. Bharathi M C (BMC)"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "UHV",
+            "teacher": "Dr. Mallegowda (MG)"
+          }
+        ]
+      },
+      {
+        "day": "Thursday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "DD&CO",
+            "teacher": "Dr. Manjula R Chougala (MRC)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "DS",
+            "teacher": "Dr. Sangeetha J (SJ)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "MATHS",
+            "teacher": "Dr. Bharathi M C (BMC)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "OOP",
+            "teacher": "Uzma Sulthana (US)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "DMS",
+            "teacher": "Mamatha A (MA)"
+          },
+          {
+            "time": "2:40 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Friday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "DS LAB",
+            "teacher": "Dr. Sangeetha J (SJ), Dr. N. S. Babu (NSB), Soumya C S (SCS)",
+            "location": "CSE LAB 1"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "DMS",
+            "teacher": "Mamatha A (MA)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "MATHS",
+            "teacher": "Dr. Bharathi M C (BMC)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "Proctor Meeting"
+          },
+          {
+            "time": "2:40 PM - 4:30 PM",
+            "subject": "MAT31 (Lateral Entry)"
+          }
+        ]
+      },
+      {
+        "day": "Saturday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "Partial Delivery"
+          },
+          {
+            "time": "11:05 AM - 4:30 PM",
+            "subject": "MAT31 (Lateral Entry)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 3,
+    "section": "D",
+    "room": "LHC 305",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+      {
+        "day": "Monday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "OOP",
+            "teacher": "Pradeep Kumar D (DPK)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "DS",
+            "teacher": "Nandini S B (NSB)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "DMS",
+            "teacher": "Dr. Seema S (SS)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "DD&CO",
+            "teacher": "Akshata S. Bhayyar (ASB)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "MATHS",
+            "teacher": "Dr. Manidipa Pal (MDP)"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "AEC (Unix Shell Programming)",
+            "teacher": "Mamatha A (MA)",
+            "location": "CSE LAB 1"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Tuesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "OOP LAB",
+            "teacher": "Pradeep Kumar D (DPK), Mamatha A (MA), Nandini S B (NSB)",
+            "location": "CSE LAB 1"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "MATHS",
+            "teacher": "Dr. Manidipa Pal (MDP)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "DS",
+            "teacher": "Nandini S B (NSB)"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "DD&CO",
+            "teacher": "Akshata S. Bhayyar (ASB)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "OOP",
+            "teacher": "Pradeep Kumar D (DPK)"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "MATHS TUT",
+            "teacher": "Dr. Manidipa Pal (MDP)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "DMS",
+            "teacher": "Dr. Seema S (SS)"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "UHV",
+            "teacher": "Soumya C S (SCS)"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Thursday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "DS",
+            "teacher": "Nandini S B (NSB)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "DD&CO",
+            "teacher": "Akshata S. Bhayyar (ASB)"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "DS LAB",
+            "teacher": "Nandini S B (NSB), Mamatha A (MA), VGS",
+            "location": "CSE LAB 1"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "UHV",
+            "teacher": "Soumya C S (SCS)"
+          },
+          {
+            "time": "2:40 PM - 4:30 PM",
+            "subject": "DD&CO LAB",
+            "teacher": "Akshata S. Bhayyar (ASB), Dr. Manjula R Chougala (MRC), RDF-SHM",
+            "location": "CSE LAB 4"
+          }
+        ]
+      },
+      {
+        "day": "Friday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "MATHS",
+            "teacher": "Dr. Manidipa Pal (MDP)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "OOP",
+            "teacher": "Pradeep Kumar D (DPK)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "DMS TUT",
+            "teacher": "Dr. Seema S (SS), Soumya C S (SCS)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "Proctor Meeting"
+          },
+          {
+            "time": "2:40 PM - 4:30 PM",
+            "subject": "MAT31 (Lateral Entry)"
+          }
+        ]
+      },
+      {
+        "day": "Saturday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "Partial Delivery"
+          },
+          {
+            "time": "11:05 AM - 4:30 PM",
+            "subject": "MAT31 (Lateral Entry)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "A",
+    "room": "LHC 206",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+      {
+        "day": "Monday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "OS",
+            "teacher": "Dr. Sangeetha V (SV)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "AIML",
+            "teacher": "Dr. S. Rajarajeswari (SRR)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "CNS / SP",
+            "teacher": "Nandini S B (NSB)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "SE",
+            "teacher": "Darshana A Naik (DN)"
+          },
+          {
+            "time": "1:45 PM - 3:35 PM",
+            "subject": "FSD LAB",
+            "teacher": "Akshata S. Bhayyar (ASB), Mallegowda (MG), JSM",
+            "location": "CSE LAB 3"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "EVS",
+            "teacher": "Civil Department Faculty"
+          }
+        ]
+      },
+      {
+        "day": "Tuesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "SE",
+            "teacher": "Darshana A Naik (DN)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "OS",
+            "teacher": "Dr. Sangeetha V (SV)"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "DBS LAB",
+            "teacher": "Dr. Sushma B (SB), DRB, Dr. TNR Kumar (TNR)",
+            "location": "CSE LAB 2"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "CNS / SP",
+            "teacher": "Nandini S B (NSB)"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "RM & IPR",
+            "teacher": "Dr. TNR Kumar (TNR)"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "OS",
+            "teacher": "Dr. Sangeetha V (SV)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "RM & IPR",
+            "teacher": "Dr. TNR Kumar (TNR)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "CNS / SP",
+            "teacher": "Nandini S B (NSB)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "SE",
+            "teacher": "Darshana A Naik (DN)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "DBS",
+            "teacher": "Dr. Sushma B (SB)"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "AEC-GIT",
+            "teacher": "Brunda G (BG)",
+            "location": "CSE LAB 4"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Thursday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "RM & IPR",
+            "teacher": "Dr. TNR Kumar (TNR)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "DBS",
+            "teacher": "Dr. Sushma B (SB)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "OS",
+            "teacher": "Dr. Sangeetha V (SV)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "AIML",
+            "teacher": "Dr. S. Rajarajeswari (SRR)"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Friday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "DBS TUT",
+            "teacher": "Dr. Sushma B (SB), Priya K (PK)"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "AIML LAB",
+            "teacher": "Dr. S. Rajarajeswari (SRR), Akshatha Kamath (AKK)",
+            "location": "CSE LAB 2"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Proctor\u2013Student Meeting / College\u2013Dept. Activities"
+          }
+        ]
+      },
+      {
+        "day": "Saturday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "Partial Delivery"
+          },
+          {
+            "time": "11:05 AM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "B",
+    "room": "LHC 207",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+      {
+        "day": "Monday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "AIML",
+            "teacher": "Jamuna S Murthy (JSM)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "SE",
+            "teacher": "Dr. TNR Kumar (TNR)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "CNS / SP",
+            "teacher": "Dr. Sangeetha V (SV)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "RM & IPR",
+            "teacher": "Priya K (PK)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "DBS TUT",
+            "teacher": "Dr. Dayananda R B (DRB), Pradeep Kumar D (DPK)"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "EVS",
+            "teacher": "Civil Department Faculty"
+          }
+        ]
+      },
+      {
+        "day": "Tuesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "SE",
+            "teacher": "Dr. TNR Kumar (TNR)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "DBS",
+            "teacher": "Dr. Dayananda R B (DRB)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "OS",
+            "teacher": "Dr. Parkavi A (APK)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "AIML",
+            "teacher": "Jamuna S Murthy (JSM)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "CNS / SP",
+            "teacher": "Dr. Sangeetha V (SV)"
+          },
+          {
+            "time": "2:40 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "RM & IPR",
+            "teacher": "Priya K (PK)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "OS",
+            "teacher": "Dr. Parkavi A (APK)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "CNS / SP",
+            "teacher": "Dr. Sangeetha V (SV)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "SE",
+            "teacher": "Dr. TNR Kumar (TNR)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "AEC \u2013 Project Management with Git",
+            "teacher": "Uzma Sulthana (US)",
+            "location": "CSE LAB 2"
+          },
+          {
+            "time": "2:40 PM - 4:30 PM",
+            "subject": "AIML LAB",
+            "teacher": "Jamuna S Murthy (JSM), Priya K (PK)",
+            "location": "CSE LAB 2"
+          }
+        ]
+      },
+      {
+        "day": "Thursday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "DBS",
+            "teacher": "Dr. Dayananda R B (DRB)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "OS",
+            "teacher": "Dr. Parkavi A (APK)"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "FSD LAB",
+            "teacher": "JGR, Akshata S. Bhayyar (ASB), Chandrika Prasad (CP)",
+            "location": "CSE LAB 3"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Friday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "DBS LAB",
+            "teacher": "Dr. Dayananda R B (DRB), Dr. Manjula R Chougala (MRC), Brunda G (BG)",
+            "location": "CSE LAB 2"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "OS",
+            "teacher": "Dr. Parkavi A (APK)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "RM & IPR",
+            "teacher": "Priya K (PK)"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Proctor\u2013Student Meeting / College\u2013Dept. Activities"
+          }
+        ]
+      },
+      {
+        "day": "Saturday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "Partial Delivery"
+          },
+          {
+            "time": "11:05 AM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "C",
+    "room": "LHC 208",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+      {
+        "day": "Monday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "DBS LAB",
+            "teacher": "Akshatha Kamath (AKK), Dr. Sushma B (SB), Veena G S (VGS)",
+            "location": "CSE LAB 2"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "CNS / SP",
+            "teacher": "Soumya C S (SCS)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "SE",
+            "teacher": "Darshana A Naik (DN)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "AIML",
+            "teacher": "Dr. Sangeetha J (SJ)"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "OS",
+            "teacher": "Darshana A Naik (DN)"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "EVS",
+            "teacher": "Civil Department Faculty"
+          }
+        ]
+      },
+      {
+        "day": "Tuesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "RM & IPR",
+            "teacher": "Veena G S (VGS)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "DBS",
+            "teacher": "Akshatha Kamath (AKK)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "OS",
+            "teacher": "Darshana A Naik (DN)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "SE",
+            "teacher": "Darshana A Naik (DN)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "CNS / SP",
+            "teacher": "Soumya C S (SCS)"
+          },
+          {
+            "time": "2:40 PM - 4:30 PM",
+            "subject": "AEC \u2013 Project Management with Git",
+            "teacher": "Brunda G (BG)",
+            "location": "CSE LAB 3"
+          }
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "AIML",
+            "teacher": "Dr. Sangeetha J (SJ)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "OS",
+            "teacher": "Darshana A Naik (DN)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "CNS / SP",
+            "teacher": "Soumya C S (SCS)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "DBS",
+            "teacher": "Akshatha Kamath (AKK)"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Thursday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "SE",
+            "teacher": "Darshana A Naik (DN)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "RM & IPR",
+            "teacher": "Veena G S (VGS)"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "DBS TUT",
+            "teacher": "Akshatha Kamath (AKK), Dr. Sushma B (SB)"
+          },
+          {
+            "time": "1:45 PM - 3:35 PM",
+            "subject": "FSD LAB",
+            "teacher": "VCD, Mallegowda (MG), Jamuna S Murthy (JSM)",
+            "location": "CSE LAB 3"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Friday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "OS",
+            "teacher": "Darshana A Naik (DN)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "RM & IPR",
+            "teacher": "Veena G S (VGS)"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "AIML LAB",
+            "teacher": "Dr. Sangeetha J (SJ), Jamuna S Murthy (JSM)",
+            "location": "CSE LAB 1"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Proctor\u2013Student Meeting / College\u2013Dept. Activities"
+          }
+        ]
+      },
+      {
+        "day": "Saturday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "Partial Delivery"
+          },
+          {
+            "time": "11:05 AM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 5,
+    "section": "D",
+    "room": "LHC 211",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+      {
+        "day": "Monday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "RM & IPR",
+            "teacher": "Priya K (PK)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "OS",
+            "teacher": "Dr. Seema S (SS)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "CNS / SP",
+            "teacher": "Soumya C S (SCS)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "SE",
+            "teacher": "Dr. Parkavi A (APK)"
+          },
+          {
+            "time": "1:45 PM - 3:35 PM",
+            "subject": "DBS LAB",
+            "teacher": "Priya K (PK), Akshatha Kamath (AKK), Dr. Seema S (SS)",
+            "location": "CSE LAB 2"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "EVS",
+            "teacher": "Civil Department Faculty"
+          }
+        ]
+      },
+      {
+        "day": "Tuesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "AIML",
+            "teacher": "Jamuna S Murthy (JSM)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "OS",
+            "teacher": "Dr. Seema S (SS)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "RM & IPR",
+            "teacher": "Priya K (PK)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "DBS",
+            "teacher": "Dr. Seema S (SS)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "CNS / SP",
+            "teacher": "Soumya C S (SCS)"
+          },
+          {
+            "time": "2:40 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "DBS TUT",
+            "teacher": "Dr. Seema S (SS), Akshatha Kamath (AKK)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "CNS / SP",
+            "teacher": "Soumya C S (SCS)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "AIML",
+            "teacher": "Jamuna S Murthy (JSM)"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Thursday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "OS",
+            "teacher": "Dr. Seema S (SS)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "DBS",
+            "teacher": "Dr. Seema S (SS)"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "AIML LAB",
+            "teacher": "Jamuna S Murthy (JSM), Dr. Sangeetha J (SJ)",
+            "location": "CSE LAB 2"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "SE",
+            "teacher": "Dr. Parkavi A (APK)"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "RM & IPR",
+            "teacher": "Priya K (PK)"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "AEC \u2013 Project Management with Git",
+            "teacher": "Uzma Sulthana (US)",
+            "location": "CSE LAB 1"
+          }
+        ]
+      },
+      {
+        "day": "Friday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "SE",
+            "teacher": "Dr. Parkavi A (APK)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "OS",
+            "teacher": "Dr. Seema S (SS)"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "FSD LAB",
+            "teacher": "Mallegowda (MG), Uzma Sulthana (US), Darshana A Naik (DN)",
+            "location": "CSE LAB 3"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Proctor\u2013Student Meeting / College\u2013Dept. Activities"
+          }
+        ]
+      },
+      {
+        "day": "Saturday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "Partial Delivery"
+          },
+          {
+            "time": "11:05 AM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 7,
+    "section": "A",
+    "room": "ESB 125",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+      {
+        "day": "Monday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "MAP",
+            "teacher": "Dr. Mallegowda M (MG)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "SAN",
+            "teacher": "Brunda G (BG)"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "Microservices LAB",
+            "teacher": "JGR, Brunda G (BG), Uzma Sulthana (US)",
+            "location": "CSE LAB 3"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "OE",
+            "teacher": "Dr. Ganeshayya Shidaganti (GIS)"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "CD",
+            "teacher": "Vishwachetan D (VCD)"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Tuesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "Skill Enhancement TUT",
+            "teacher": "SJ, Vishwachetan D (VCD)",
+            "location": "CSE LAB 4"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "MAP TUT",
+            "teacher": "Dr. Mallegowda M (MG), PN",
+            "location": "CSE LAB 3"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "OE",
+            "teacher": "Dr. Ganeshayya Shidaganti (GIS)"
+          },
+          {
+            "time": "2:40 PM - 3:35 PM",
+            "subject": "CD",
+            "teacher": "Vishwachetan D (VCD)"
+          },
+          {
+            "time": "3:35 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "CD LAB",
+            "teacher": "Vishwachetan D (VCD), Brunda G (BG)",
+            "location": "CSE LAB 3"
+          },
+          {
+            "time": "11:05 AM - 12:55 PM",
+            "subject": "Skill Enhancement LAB",
+            "teacher": "SJ, Pradeep Kumar D (DPK), Chandrika Prasad (CP)",
+            "location": "CSE LAB 3"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "OE",
+            "teacher": "Dr. Ganeshayya Shidaganti (GIS)"
+          },
+          {
+            "time": "2:40 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Thursday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 9:55 AM",
+            "subject": "SAN",
+            "teacher": "Brunda G (BG)"
+          },
+          {
+            "time": "9:55 AM - 10:50 AM",
+            "subject": "MAP",
+            "teacher": "Dr. Mallegowda M (MG)"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "SAN",
+            "teacher": "Brunda G (BG)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "CD",
+            "teacher": "Vishwachetan D (VCD)"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Friday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 12:55 PM",
+            "subject": "Industry Talk / Training"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Proctor\u2013Student Meeting / College\u2013Dept. Activities"
+          }
+        ]
+      },
+      {
+        "day": "Saturday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "Partial Delivery"
+          },
+          {
+            "time": "11:05 AM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "semester": 7,
+    "section": "B",
+    "room": "ESB 223",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+      {
+        "day": "Monday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "Skill Enhancement TUT",
+            "teacher": "Vishwachetan D (VCD), Darshana A Naik (DN)",
+            "location": "CSE LAB 3"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "MAP",
+            "teacher": "Dr. Mallegowda M (MG)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "CD",
+            "teacher": "Vishwachetan D (VCD)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "OE",
+            "teacher": "Dr. Ganeshayya Shidaganti (GIS)"
+          },
+          {
+            "time": "2:40 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Tuesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "Microservices LAB",
+            "teacher": "JGR, Brunda G (BG), Uzma Sulthana (US)",
+            "location": "CSE LAB 3"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "SAN",
+            "teacher": "Dr. Monica R. Muddada (MRC)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "CD",
+            "teacher": "Vishwachetan D (VCD)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "OE",
+            "teacher": "Dr. Ganeshayya Shidaganti (GIS)"
+          },
+          {
+            "time": "2:40 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "MAP TUT",
+            "teacher": "Dr. Mallegowda M (MG), PN",
+            "location": "CSE LAB 4"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "SAN",
+            "teacher": "Dr. Monica R. Muddada (MRC)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "CD",
+            "teacher": "Vishwachetan D (VCD)"
+          },
+          {
+            "time": "1:45 PM - 2:40 PM",
+            "subject": "OE",
+            "teacher": "Dr. Ganeshayya Shidaganti (GIS)"
+          },
+          {
+            "time": "2:40 PM - 4:30 PM",
+            "subject": "Skill Enhancement LAB",
+            "teacher": "Vishwachetan D (VCD), Darshana A Naik (DN), Dr. Sangeetha V (SV)",
+            "location": "CSE LAB 3"
+          }
+        ]
+      },
+      {
+        "day": "Thursday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "CD LAB",
+            "teacher": "Vishwachetan D (VCD), Uzma Sulthana (US)",
+            "location": "CSE LAB 3"
+          },
+          {
+            "time": "11:05 AM - 12:00 PM",
+            "subject": "SAN",
+            "teacher": "Dr. Monica R. Muddada (MRC)"
+          },
+          {
+            "time": "12:00 PM - 12:55 PM",
+            "subject": "MAP",
+            "teacher": "Dr. Mallegowda M (MG)"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      },
+      {
+        "day": "Friday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 12:55 PM",
+            "subject": "Industry Talk / Training"
+          },
+          {
+            "time": "1:45 PM - 4:30 PM",
+            "subject": "Proctor\u2013Student Meeting / College\u2013Dept. Activities"
+          }
+        ]
+      },
+      {
+        "day": "Saturday",
+        "schedule": [
+          {
+            "time": "9:00 AM - 10:50 AM",
+            "subject": "Partial Delivery"
+          },
+          {
+            "time": "11:05 AM - 4:30 PM",
+            "subject": "Industry Talk / Training"
+          }
+        ]
+      }
+    ]
+  }
+]

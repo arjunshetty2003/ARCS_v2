@@ -1,0 +1,277 @@
+[
+    {
+        "day": "Thursday",
+        "semester": 3,
+        "section": "A",
+        "room": "LHC 301",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "OOP",
+                "teacher": "SRR"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "DMS",
+                "teacher": "JGR"
+            },
+            {
+                "time": "11:05 AM - 12:00 PM",
+                "subject": "DD&CO",
+                "teacher": "MRC"
+            },
+            {
+                "time": "12:00 PM - 12:55 PM",
+                "subject": "MATHS",
+                "teacher": "RP"
+            }
+        ]
+    },
+    {
+        "day": "Thursday",
+        "semester": 3,
+        "section": "B",
+        "room": "LHC 303",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "MATHS",
+                "teacher": "RSB"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "DMS",
+                "teacher": "SCS"
+            },
+            {
+                "time": "11:05 AM - 12:55 PM",
+                "subject": "OOP LAB / CSE LAB 4",
+                "teacher": "MA, DPK, DBM"
+            }
+        ]
+    },
+    {
+        "day": "Thursday",
+        "semester": 3,
+        "section": "C",
+        "room": "LHC 304",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "DD&CO",
+                "teacher": "MRC"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "DS",
+                "teacher": "SJ"
+            },
+            {
+                "time": "11:05 AM - 12:00 PM",
+                "subject": "MATHS",
+                "teacher": "BMC"
+            },
+            {
+                "time": "12:00 PM - 12:55 PM",
+                "subject": "OOP",
+                "teacher": "US"
+            },
+            {
+                "time": "1:45 PM - 2:40 PM",
+                "subject": "DMS",
+                "teacher": "MA"
+            }
+        ]
+    },
+    {
+        "day": "Thursday",
+        "semester": 3,
+        "section": "D",
+        "room": "LHC 305",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "DD&CO",
+                "teacher": "ASB"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "DS",
+                "teacher": "NSB"
+            },
+            {
+                "time": "11:05 AM - 12:55 PM",
+                "subject": "DS LAB / CSE LAB 1",
+                "teacher": "NSB, CP, VGS"
+            },
+            {
+                "time": "1:45 PM - 2:40 PM",
+                "subject": "UHV",
+                "teacher": "SCS"
+            }
+        ]
+    },
+    {
+        "day": "Thursday",
+        "semester": 5,
+        "section": "A",
+        "room": "LHC 206",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "DBS",
+                "teacher": "SB"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "OS",
+                "teacher": "SV"
+            },
+            {
+                "time": "11:05 AM - 12:00 PM",
+                "subject": "RM & IPR",
+                "teacher": "TNR"
+            },
+            {
+                "time": "12:00 PM - 12:55 PM",
+                "subject": "AIML",
+                "teacher": "SRR"
+            }
+        ]
+    },
+    {
+        "day": "Thursday",
+        "semester": 5,
+        "section": "B",
+        "room": "LHC 207",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "OS",
+                "teacher": "APK"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "DBS",
+                "teacher": "DRB"
+            },
+            {
+                "time": "11:05 AM - 12:55 PM",
+                "subject": "FSD LAB / CSE LAB 3",
+                "teacher": "JGR, ASB, SK, RDF-SHM"
+            }
+        ]
+    },
+    {
+        "day": "Thursday",
+        "semester": 5,
+        "section": "C",
+        "room": "LHC 208",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "SE",
+                "teacher": "DPK"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "RM & IPR",
+                "teacher": "VGS"
+            },
+            {
+                "time": "11:05 AM - 12:00 PM",
+                "subject": "DBS TUT",
+                "teacher": "AKK, SB"
+            },
+            {
+                "time": "1:45 PM - 4:30 PM",
+                "subject": "FSD LAB / CSE LAB 3",
+                "teacher": "VCD, BG, PN"
+            }
+        ]
+    },
+    {
+        "day": "Thursday",
+        "semester": 5,
+        "section": "D",
+        "room": "LHC 211",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "OS",
+                "teacher": "CP"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "DBS",
+                "teacher": "SS"
+            },
+            {
+                "time": "11:05 AM - 12:55 PM",
+                "subject": "AIML LAB / CSE LAB 2",
+                "teacher": "JSM, SM"
+            },
+            {
+                "time": "1:45 PM - 4:30 PM",
+                "subject": "FSD LAB / CSE LAB 4",
+                "teacher": "MG, US, DN"
+            }
+        ]
+    },
+    {
+        "day": "Thursday",
+        "semester": 7,
+        "section": "A",
+        "room": "ESB 125",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "SAN",
+                "teacher": "BG"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "MAP",
+                "teacher": "MG"
+            },
+            {
+                "time": "11:05 AM - 12:00 PM",
+                "subject": "SAN",
+                "teacher": "BG"
+            },
+            {
+                "time": "12:00 PM - 12:55 PM",
+                "subject": "CD",
+                "teacher": "VCD"
+            }
+        ]
+    },
+    {
+        "day": "Thursday",
+        "semester": 7,
+        "section": "B",
+        "room": "ESB 223",
+        "schedule": [
+            {
+                "time": "9:00 AM - 9:55 AM",
+                "subject": "CD",
+                "teacher": "VCD"
+            },
+            {
+                "time": "9:55 AM - 10:50 AM",
+                "subject": "CD",
+                "teacher": "VCD"
+            },
+            {
+                "time": "11:05 AM - 12:00 PM",
+                "subject": "SAN",
+                "teacher": "MRM"
+            },
+            {
+                "time": "12:00 PM - 12:55 PM",
+                "subject": "MAP",
+                "teacher": "MG"
+            }
+        ]
+    }
+]

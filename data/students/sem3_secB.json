@@ -1,0 +1,182 @@
+{
+    "semester": 3,
+    "section": "B",
+    "room": "LHC 303",
+    "academic_year": "2025-2026 (ODD)",
+    "term": "10-09-2025 to 31-12-2025",
+    "break": "12:55 PM - 1:45 PM",
+    "timetable": [
+        {
+            "day": "Monday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "DD&CO LAB",
+                    "teacher": "Akshata S. Bhayyar (ASB), Dr. Parkavi A (APK), RDF-BD",
+                    "location": "CSE LAB 4"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "OOP",
+                    "teacher": "Mamatha A (MA)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "DS",
+                    "teacher": "Dr. Sushma B (SB)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "MATHS",
+                    "teacher": "Dr. S. Suresh Babu (RSB)"
+                },
+                {
+                    "time": "2:40 PM - 3:35 PM",
+                    "subject": "DMS TUT",
+                    "teacher": "Soumya C S (SCS), Dr. N. S. Babu (NSB)"
+                }
+            ]
+        },
+        {
+            "day": "Tuesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "DMS",
+                    "teacher": "Soumya C S (SCS)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "MATHS TUT",
+                    "teacher": "Dr. S. Suresh Babu (RSB)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "DD&CO",
+                    "teacher": "Akshata S. Bhayyar (ASB)"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "DS",
+                    "teacher": "Dr. Sushma B (SB)"
+                },
+                {
+                    "time": "2:40 PM - 3:35 PM",
+                    "subject": "AEC (Unix Shell Programming)",
+                    "teacher": "Priya K (PK)",
+                    "location": "CSE LAB 1"
+                },
+                {
+                    "time": "3:35 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Wednesday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "DS LAB",
+                    "teacher": "Dr. Sushma B (SB), Dr. N. S. Babu (NSB), VGS",
+                    "location": "CSE LAB 1"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "OOP",
+                    "teacher": "Mamatha A (MA)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "UHV",
+                    "teacher": "VGS"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "MATHS",
+                    "teacher": "Dr. S. Suresh Babu (RSB)"
+                },
+                {
+                    "time": "2:40 PM - 3:35 PM",
+                    "subject": "DD&CO",
+                    "teacher": "Akshata S. Bhayyar (ASB)"
+                },
+                {
+                    "time": "3:35 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Thursday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "MATHS",
+                    "teacher": "Dr. S. Suresh Babu (RSB)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "DMS",
+                    "teacher": "Soumya C S (SCS)"
+                },
+                {
+                    "time": "11:05 AM - 12:55 PM",
+                    "subject": "OOP LAB",
+                    "teacher": "Mamatha A (MA), DPK, Priya K (PK)",
+                    "location": "CSE LAB 4"
+                },
+                {
+                    "time": "1:45 PM - 4:30 PM",
+                    "subject": "Industry Talk / Training"
+                }
+            ]
+        },
+        {
+            "day": "Friday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 9:55 AM",
+                    "subject": "OOP",
+                    "teacher": "Mamatha A (MA)"
+                },
+                {
+                    "time": "9:55 AM - 10:50 AM",
+                    "subject": "DD&CO",
+                    "teacher": "Akshata S. Bhayyar (ASB)"
+                },
+                {
+                    "time": "11:05 AM - 12:00 PM",
+                    "subject": "DS",
+                    "teacher": "Dr. Sushma B (SB)"
+                },
+                {
+                    "time": "12:00 PM - 12:55 PM",
+                    "subject": "UHV",
+                    "teacher": "VGS"
+                },
+                {
+                    "time": "1:45 PM - 2:40 PM",
+                    "subject": "Proctor Meeting"
+                },
+                {
+                    "time": "2:40 PM - 4:30 PM",
+                    "subject": "MAT31 (Lateral Entry)"
+                }
+            ]
+        },
+        {
+            "day": "Saturday",
+            "schedule": [
+                {
+                    "time": "9:00 AM - 10:50 AM",
+                    "subject": "Partial Delivery"
+                },
+                {
+                    "time": "11:05 AM - 4:30 PM",
+                    "subject": "MAT31 (Lateral Entry)"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,522 @@
+[
+  {
+    "semester_id": "sem3",
+    "section_id": "secA",
+    "map": [
+      {
+        "course_code": "CS31",
+        "course": "Mathematics (Laplace Transforms & Vector Space)",
+        "faculty": "Dr. S. Ramprasad (RP)"
+      },
+      {
+        "course_code": "CS32",
+        "course": "Digital Design & Computer Organization (DD&CO)",
+        "faculty": "Dr. Manjula R Chougala (MRC)"
+      },
+      {
+        "course_code": "CS33",
+        "course": "Data Structures (DS)",
+        "faculty": "Akshatha Kamath (AKK)"
+      },
+      {
+        "course_code": "CS34",
+        "course": "Object Oriented Programming (OOP)",
+        "faculty": "Dr. Rajarajeswari (SRR)"
+      },
+      {
+        "course_code": "CS35",
+        "course": "Discrete Mathematical Structures (DMS)",
+        "faculty": "Dr. Geetha J"
+      },
+      {
+        "course_code": "CSL36",
+        "course": "Data Structures Laboratory",
+        "faculty": "AKK, SCS, VGS"
+      },
+      {
+        "course_code": "CSL37",
+        "course": "Object Oriented Programming Laboratory",
+        "faculty": "SRR, US, MRC"
+      },
+      {
+        "course_code": "UHV38",
+        "course": "Universal Human Values (UHV)",
+        "faculty": "Dr. Parkavi A (APK)"
+      },
+      {
+        "course_code": "CSAEC310",
+        "course": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "faculty": "Dr. Manjula R Chougala (MRC)"
+      }
+    ]
+  },
+  {
+    "semester_id": "sem3",
+    "section_id": "secB",
+    "map": [
+      {
+        "course_code": "CS31",
+        "course": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "faculty": "Dr. S. Suresh Babu (RSB)"
+      },
+      {
+        "course_code": "CS32",
+        "course": "Digital Design and Computer Organization (DD&CO)",
+        "faculty": "Akshata S. Bhayyar (ASB)"
+      },
+      {
+        "course_code": "CS33",
+        "course": "Data Structures (DS)",
+        "faculty": "Dr. Sushma B (SB)"
+      },
+      {
+        "course_code": "CS34",
+        "course": "Object Oriented Programming (OOP)",
+        "faculty": "Mamatha A (MA)"
+      },
+      {
+        "course_code": "CS35",
+        "course": "Discrete Mathematical Structures (DMS)",
+        "faculty": "Soumya C S (SCS)"
+      },
+      {
+        "course_code": "CSL36",
+        "course": "Data Structures Laboratory",
+        "faculty": "SB, NSB, VGS"
+      },
+      {
+        "course_code": "CSL37",
+        "course": "Object Oriented Programming Laboratory",
+        "faculty": "MA, DPK, PK"
+      },
+      {
+        "course_code": "UHV38",
+        "course": "Universal Human Value Course (UHV)",
+        "faculty": "VGS"
+      },
+      {
+        "course_code": "CSAEC310",
+        "course": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "faculty": "Priya K (PK)"
+      }
+    ]
+  },
+  {
+    "semester_id": "sem3",
+    "section_id": "secC",
+    "map": [
+      {
+        "course_code": "CS31",
+        "course": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "faculty": "Dr. Bharathi M C (BMC)"
+      },
+      {
+        "course_code": "CS32",
+        "course": "Digital Design and Computer Organization (DD&CO)",
+        "faculty": "Dr. Manjula R Chougala (MRC)"
+      },
+      {
+        "course_code": "CS33",
+        "course": "Data Structures (DS)",
+        "faculty": "Dr. Sangeetha J (SJ)"
+      },
+      {
+        "course_code": "CS34",
+        "course": "Object Oriented Programming (OOP)",
+        "faculty": "Uzma Sulthana (US)"
+      },
+      {
+        "course_code": "CS35",
+        "course": "Discrete Mathematical Structures (DMS)",
+        "faculty": "Mamatha A (MA)"
+      },
+      {
+        "course_code": "CSL36",
+        "course": "Data Structures Laboratory",
+        "faculty": "SJ, NSB, SCS"
+      },
+      {
+        "course_code": "CSL37",
+        "course": "Object Oriented Programming Laboratory",
+        "faculty": "US, MA, CP"
+      },
+      {
+        "course_code": "UHV38",
+        "course": "Universal Human Value Course (UHV)",
+        "faculty": "Dr. Mallegowda (MG)"
+      },
+      {
+        "course_code": "CSAEC310",
+        "course": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "faculty": "Dr. Chandrika Prasad (CP)"
+      }
+    ]
+  },
+  {
+    "semester_id": "sem3",
+    "section_id": "secD",
+    "map": [
+      {
+        "course_code": "CS31",
+        "course": "Mathematics (Laplace Transforms & Vector Spaces)",
+        "faculty": "Dr. Manidipa Pal (MDP)"
+      },
+      {
+        "course_code": "CS32",
+        "course": "Digital Design and Computer Organization (DD&CO)",
+        "faculty": "Akshata S. Bhayyar (ASB)"
+      },
+      {
+        "course_code": "CS33",
+        "course": "Data Structures (DS)",
+        "faculty": "Nandini S B (NSB)"
+      },
+      {
+        "course_code": "CS34",
+        "course": "Object Oriented Programming (OOP)",
+        "faculty": "Pradeep Kumar D (DPK)"
+      },
+      {
+        "course_code": "CS35",
+        "course": "Discrete Mathematical Structures (DMS)",
+        "faculty": "Dr. Seema S (SS)"
+      },
+      {
+        "course_code": "CSL36",
+        "course": "Data Structures Laboratory",
+        "faculty": "NSB, MA, VGS"
+      },
+      {
+        "course_code": "CSL37",
+        "course": "Object Oriented Programming Laboratory",
+        "faculty": "DPK, MA, NSB"
+      },
+      {
+        "course_code": "UHV38",
+        "course": "Universal Human Value Course (UHV)",
+        "faculty": "Soumya C S (SCS)"
+      },
+      {
+        "course_code": "CSAEC310",
+        "course": "Ability Enhancement Course \u2013 Unix Shell Programming",
+        "faculty": "Mamatha A (MA)"
+      }
+    ]
+  },
+  {
+    "semester_id": "sem5",
+    "section_id": "secA",
+    "map": [
+      {
+        "course_code": "CS51",
+        "course": "Software Engineering and Modelling (SE)",
+        "faculty": "Darshana A Naik (DN)"
+      },
+      {
+        "course_code": "CS52",
+        "course": "Artificial Intelligence and Machine Learning (AIML)",
+        "faculty": "Dr. S. Rajarajeswari (SRR)"
+      },
+      {
+        "course_code": "CS53",
+        "course": "Database Systems (DBS)",
+        "faculty": "Dr. Sushma B (SB)"
+      },
+      {
+        "course_code": "CS54",
+        "course": "Operating Systems (OS)",
+        "faculty": "Dr. Sangeetha V (SV)"
+      },
+      {
+        "course_code": "CS555",
+        "course": "Cryptography and Network Security (CNS)",
+        "faculty": "Nandini S B (NSB)"
+      },
+      {
+        "course_code": "CSE551",
+        "course": "Secure Programming (SP)",
+        "faculty": "Dr. Shilpa S Choudhari (SSC)"
+      },
+      {
+        "course_code": "CSL56",
+        "course": "Database Laboratory",
+        "faculty": "SB, DRB, TNR"
+      },
+      {
+        "course_code": "CSL57",
+        "course": "Full Stack Development Laboratory",
+        "faculty": "ASB, MG, JSM"
+      },
+      {
+        "course_code": "AL58",
+        "course": "Research Methodology & IPR",
+        "faculty": "Dr. TNR Kumar (TNR)"
+      },
+      {
+        "course_code": "CSAEC510",
+        "course": "AEC \u2013 Project Management with Git",
+        "faculty": "Brunda G (BG)"
+      },
+      {
+        "course_code": "HS59",
+        "course": "Environmental Studies (EVS)",
+        "faculty": "Civil Department Faculty"
+      }
+    ]
+  },
+  {
+    "semester_id": "sem5",
+    "section_id": "secB",
+    "map": [
+      {
+        "course_code": "CS51",
+        "course": "Software Engineering and Modelling (SE)",
+        "faculty": "Dr. TNR Kumar (TNR)"
+      },
+      {
+        "course_code": "CS52",
+        "course": "Artificial Intelligence and Machine Learning (AIML)",
+        "faculty": "Jamuna S Murthy (JSM)"
+      },
+      {
+        "course_code": "CS53",
+        "course": "Database Systems (DBS)",
+        "faculty": "Dr. Dayananda R B (DRB)"
+      },
+      {
+        "course_code": "CS54",
+        "course": "Operating Systems (OS)",
+        "faculty": "Dr. Parkavi A (APK)"
+      },
+      {
+        "course_code": "CSE555",
+        "course": "Cryptography and Network Security (CNS)",
+        "faculty": "Dr. Sangeetha V (SV)"
+      },
+      {
+        "course_code": "CSE551",
+        "course": "Secure Programming (SP)",
+        "faculty": "Dr. Shilpa S Choudhari (SSC)"
+      },
+      {
+        "course_code": "CSL56",
+        "course": "Database Laboratory",
+        "faculty": "DRB, MRC, BG"
+      },
+      {
+        "course_code": "CSL57",
+        "course": "Full Stack Development Laboratory",
+        "faculty": "JGR, ASB, CP"
+      },
+      {
+        "course_code": "AL58",
+        "course": "Research Methodology & IPR",
+        "faculty": "Priya K (PK)"
+      },
+      {
+        "course_code": "CSAEC510",
+        "course": "AEC \u2013 Project Management with Git",
+        "faculty": "Uzma Sulthana (US)"
+      },
+      {
+        "course_code": "HS59",
+        "course": "Environmental Studies (EVS)",
+        "faculty": "Civil Department Faculty"
+      }
+    ]
+  },
+  {
+    "semester_id": "sem5",
+    "section_id": "secC",
+    "map": [
+      {
+        "course_code": "CS51",
+        "course": "Software Engineering and Modelling (SE)",
+        "faculty": "Pradeep Kumar D (DPK)"
+      },
+      {
+        "course_code": "CS52",
+        "course": "Artificial Intelligence and Machine Learning (AIML)",
+        "faculty": "Dr. Sangeetha J (SJ)"
+      },
+      {
+        "course_code": "CS53",
+        "course": "Database Systems (DBS)",
+        "faculty": "Akshatha Kamath (AKK)"
+      },
+      {
+        "course_code": "CS54",
+        "course": "Operating Systems (OS)",
+        "faculty": "Darshana A Naik (DN)"
+      },
+      {
+        "course_code": "CSE555",
+        "course": "Cryptography and Network Security (CNS)",
+        "faculty": "Soumya C S (SCS)"
+      },
+      {
+        "course_code": "CSE551",
+        "course": "Secure Programming (SP)",
+        "faculty": "Dr. Shilpa S Choudhari (SSC)"
+      },
+      {
+        "course_code": "CSL56",
+        "course": "Database Laboratory",
+        "faculty": "AKK, SB, VGS"
+      },
+      {
+        "course_code": "CSL57",
+        "course": "Full Stack Development Laboratory",
+        "faculty": "VCD, MG, JSM"
+      },
+      {
+        "course_code": "AL58",
+        "course": "Research Methodology & IPR",
+        "faculty": "Veena G S (VGS)"
+      },
+      {
+        "course_code": "CSAEC510",
+        "course": "AEC \u2013 Project Management with Git",
+        "faculty": "Brunda G (BG)"
+      },
+      {
+        "course_code": "HS59",
+        "course": "Environmental Studies (EVS)",
+        "faculty": "Civil Department Faculty"
+      }
+    ]
+  },
+  {
+    "semester_id": "sem5",
+    "section_id": "secD",
+    "map": [
+      {
+        "course_code": "CS51",
+        "course": "Software Engineering and Modelling (SE)",
+        "faculty": "Dr. Parkavi A (APK)"
+      },
+      {
+        "course_code": "CS52",
+        "course": "Artificial Intelligence and Machine Learning (AIML)",
+        "faculty": "Jamuna S Murthy (JSM)"
+      },
+      {
+        "course_code": "CS53",
+        "course": "Database Systems (DBS)",
+        "faculty": "Dr. Seema S (SS)"
+      },
+      {
+        "course_code": "CS54",
+        "course": "Operating Systems (OS)",
+        "faculty": "Dr. Seema S (SS)"
+      },
+      {
+        "course_code": "CSE555",
+        "course": "Cryptography and Network Security (CNS)",
+        "faculty": "Soumya C S (SCS)"
+      },
+      {
+        "course_code": "CSE551",
+        "course": "Secure Programming (SP)",
+        "faculty": "Dr. Shilpa S Choudhari (SSC)"
+      },
+      {
+        "course_code": "CSL56",
+        "course": "Database Laboratory",
+        "faculty": "PK, AKK, SS"
+      },
+      {
+        "course_code": "CSL57",
+        "course": "Full Stack Development Laboratory",
+        "faculty": "MG, BG, DN"
+      },
+      {
+        "course_code": "AL58",
+        "course": "Research Methodology & IPR",
+        "faculty": "Priya K (PK)"
+      },
+      {
+        "course_code": "CSAEC510",
+        "course": "AEC \u2013 Project Management with Git",
+        "faculty": "Uzma Sulthana (US)"
+      },
+      {
+        "course_code": "HS59",
+        "course": "Environmental Studies (EVS)",
+        "faculty": "Civil Department Faculty"
+      }
+    ]
+  },
+  {
+    "semester_id": "sem7",
+    "section_id": "secA",
+    "map": [
+      {
+        "course_code": "CS71",
+        "course": "Compiler Design (CD)",
+        "faculty": "Vishwachetan D (VCD)"
+      },
+      {
+        "course_code": "CS72",
+        "course": "Multicore Architecture and Programming (MAP)",
+        "faculty": "Dr. Mallegowda M (MG)"
+      },
+      {
+        "course_code": "CSE734",
+        "course": "Storage Area Networks (SAN)",
+        "faculty": "Brunda G (BG)"
+      },
+      {
+        "course_code": "CSOE10",
+        "course": "Institutional Open Elective \u2013 Introduction to Big Data Analytics (OE)",
+        "faculty": "Dr. Ganeshayya Shidaganti (GIS)"
+      },
+      {
+        "course_code": "CSL74",
+        "course": "Microservices Laboratory",
+        "faculty": "JGR, BG, US"
+      },
+      {
+        "course_code": "CSL75",
+        "course": "Skill Enhancement Lab \u2013 Generative AI Application Lab",
+        "faculty": "SJ, VCD, DPK, CP"
+      }
+    ]
+  },
+  {
+    "semester_id": "sem7",
+    "section_id": "secB",
+    "map": [
+      {
+        "course_code": "CS71",
+        "course": "Compiler Design (CD)",
+        "faculty": "Vishwachetan D (VCD)"
+      },
+      {
+        "course_code": "CS72",
+        "course": "Multicore Architecture and Programming (MAP)",
+        "faculty": "Dr. Mallegowda M (MG)"
+      },
+      {
+        "course_code": "CSE734",
+        "course": "Storage Area Networks (SAN)",
+        "faculty": "Dr. Monica R. Muddada (MRC)"
+      },
+      {
+        "course_code": "CSOE10",
+        "course": "Institutional Open Elective \u2013 Introduction to Big Data Analytics (OE)",
+        "faculty": "Dr. Ganeshayya Shidaganti (GIS)"
+      },
+      {
+        "course_code": "CSL74",
+        "course": "Microservices Laboratory",
+        "faculty": "JGR, BG, US"
+      },
+      {
+        "course_code": "CSL75",
+        "course": "Skill Enhancement Lab \u2013 Generative AI Application Lab",
+        "faculty": "VCD, DN, SV"
+      }
+    ]
+  }
+]
