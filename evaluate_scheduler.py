@@ -109,12 +109,17 @@ def calculate_metrics(schedule_list, teacher_data, student_data, marks_data):
                 day_schedule = next((d['schedule'] for d in tt if d['day'] == day), [])
                 
                 for class_s in day_schedule:
+                    subj = class_s.get('subject', '')
+                    # Ignore Soft Constraints as per User Request
+                    if "Industry Talk" in subj or "Proctor Meeting" in subj:
+                        continue
+                        
                     t_str = class_s.get('time', '')
                     c_start, c_end = parse_time_slot(t_str)
                     if c_start and c_end:
                          if p_start < c_end and p_end > c_start:
                              is_valid = False
-                             reason = f"Conflict: Students (Sem {sem}-{sec}) have '{class_s.get('subject')}' at {t_str}."
+                             reason = f"Conflict: Students (Sem {sem}-{sec}) have '{subj}' at {t_str}."
                              break
             
             # Check Teacher Availability
@@ -137,6 +142,11 @@ def calculate_metrics(schedule_list, teacher_data, student_data, marks_data):
 
         if is_valid:
             metrics['valid_sessions'] += 1
+            # Check for Soft Constraint (4:30 PM Preference)
+            # 4:30 PM = 16:30
+            if p_start.hour == 16 and p_start.minute == 30:
+                metrics.setdefault('preferred_slot_count', 0)
+                metrics['preferred_slot_count'] += 1
         else:
             metrics['hallucinations'] += 1
             metrics['hallucination_details'].append(f"{item.get('Course')} ({sem}-{sec}): {reason}")
@@ -145,6 +155,29 @@ def calculate_metrics(schedule_list, teacher_data, student_data, marks_data):
         metrics['hallucination_rate'] = (metrics['hallucinations'] / metrics['total_sessions_proposed']) * 100
         
     return metrics
+
+import matplotlib.pyplot as plt
+
+def generate_matplotlib_chart(data_dict, title, x_label, y_label, file_name):
+    if not data_dict:
+        return
+        
+    labels = list(data_dict.keys())
+    values = list(data_dict.values())
+    
+    plt.figure(figsize=(10, 6))
+    plt.bar(labels, values, color='skyblue')
+    plt.xlabel(x_label)
+    plt.ylabel(y_label)
+    plt.title(title)
+    plt.xticks(rotation=45, ha='right')
+    plt.tight_layout()
+    
+    # Save to file
+    output_path = f"data/{file_name}"
+    plt.savefig(output_path)
+    print(f"📉 Check {output_path} for the chart.")
+    plt.close()
 
 def generate_schedule(t_data, s_data, m_data):
     # Retrying 2.5-flash (Quota should be reset)
@@ -159,7 +192,9 @@ def generate_schedule(t_data, s_data, m_data):
     1. Standard Class Periods are exactly 55 minutes long.
     2. Exact Start Times: 9:00 AM, 9:55 AM, 11:05 AM, 12:00 PM, 1:45 PM, 2:40 PM, 3:35 PM, 4:30 PM (ends 5:30 PM).
     3. EXCLUDE LABS.
-    4. CHECK STUDENT & TEACHER AVAILABILITY. Use gaps or 4:30 PM preferred.
+    4. CHECK STUDENT & TEACHER AVAILABILITY. 
+       - NOTE: "Industry Talk / Training" and "Proctor Meeting" are considered FREE slots. You can overwrite them.
+       - Use gaps or 4:30 PM preferred.
     
     Data Context:
     1. Teacher Schedule: {json.dumps(t_data)}
@@ -226,6 +261,11 @@ def main():
         print("Error: Could not find data files in 'data/' directory.")
         return
 
+    # FILTER DATA: Test Small Portion (Semester 3 Only)
+    print("Optimization: Filtering for Semester 3 only to fit context window...")
+    s_data = [s for s in s_data if str(s.get('semester')) == '3']
+    m_data = [m for m in m_data if str(m.get('semester')) == '3']
+    
     # Generate
     schedule = generate_schedule(t_data, s_data, m_data)
     
@@ -241,6 +281,13 @@ def main():
     
     print(f"Recall Score (Student Coverage):     {metrics['recall_score']:.2f}%")
     print(f"Hallucination Rate (Conflicts):      {metrics['hallucination_rate']:.2f}%")
+    
+    # Calculate Preference Score
+    pref_score = 0
+    if metrics['valid_sessions'] > 0:
+        pref_score = (metrics.get('preferred_slot_count', 0) / metrics['valid_sessions']) * 100
+        
+    print(f"Slot Preference Score (4:30 PM):     {pref_score:.2f}%")
     print(f"Valid Sessions:                      {metrics['valid_sessions']} / {metrics['total_sessions_proposed']}")
     
     if metrics['hallucinations'] > 0:
@@ -249,6 +296,49 @@ def main():
             print(f" - {h}")
     else:
         print("\n✅ Perfect! No conflicts found.")
+
+    # --- 1. Slot Distribution Chart ---
+    slot_counts = {}
+    student_load = {}
+    
+    for item in schedule:
+        # Slot Counting
+        slot = item.get('Proposed Slot', 'Unknown')
+        slot_counts[slot] = slot_counts.get(slot, 0) + 1
+        
+        # Student Load Counting
+        st_field = item.get('Students', [])
+        if isinstance(st_field, str):
+            s_list = [s.strip() for s in st_field.split(',')]
+        else:
+            s_list = st_field
+            
+        for s in s_list:
+            student_load[s] = student_load.get(s, 0) + 1
+
+    # Generate Slot Chart
+    generate_matplotlib_chart(
+        slot_counts, 
+        "Slot Distribution Heatmap", 
+        "Time Slots", 
+        "Number of Sessions",
+        "slot_distribution.png"
+    )
+
+    # --- 2. Student Load Histogram ---
+    # Convert {Student: Count} -> {Count: Num_Students}
+    load_histogram = {}
+    for student, count in student_load.items():
+        label = f"{count} Classes"
+        load_histogram[label] = load_histogram.get(label, 0) + 1
+        
+    generate_matplotlib_chart(
+        load_histogram, 
+        "Student Load Histogram (Fairness)", 
+        "Workload (Sessions/Student)", 
+        "Count of Students",
+        "student_load_fairness.png"
+    )
 
 if __name__ == "__main__":
     main()

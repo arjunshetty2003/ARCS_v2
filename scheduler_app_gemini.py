@@ -51,6 +51,7 @@ def generate_schedule_with_gemini(teacher_data, student_data, marks_data):
     4. **CRITICAL**: You MUST check the 'student_data' for the specific Semester & Section. 
        - If the students have a regular class at 2:40 PM on Monday, you CANNOT schedule a remedial class then.
        - You must find a GAP (an empty slot in their schedule) OR use the 4:30 PM - 5:30 PM slot (which is usually free).
+       - NOTE: "Industry Talk / Training", "Proctor Meeting", and "Partial Delivery" are considered FREE slots. You can overwrite them.
        - If a day's classes end at 3:35 PM, you can use the 3:35 PM - 4:30 PM slot.
     
     Rules:
@@ -110,11 +111,20 @@ def main():
                 # Parse JSON
                 try:
                     import re
-                    # Robust extraction: Find the first '[' and last ']'
-                    match = re.search(r'\[.*\]', result_text, re.DOTALL)
                     
-                    if match:
-                        json_str = match.group(0)
+                    # Step 1: Remove markdown code blocks if present
+                    cleaned_text = result_text
+                    # Remove ```json and ``` markers
+                    cleaned_text = re.sub(r'```json\s*', '', cleaned_text)
+                    cleaned_text = re.sub(r'```\s*', '', cleaned_text)
+                    
+                    # Step 2: Find JSON array - look for [ ... ]
+                    # Find the first '[' and last ']' positions
+                    start_idx = cleaned_text.find('[')
+                    end_idx = cleaned_text.rfind(']')
+                    
+                    if start_idx != -1 and end_idx != -1 and end_idx > start_idx:
+                        json_str = cleaned_text[start_idx:end_idx + 1]
                         schedule_list = json.loads(json_str)
                     else:
                         raise ValueError("No JSON array found in response")
