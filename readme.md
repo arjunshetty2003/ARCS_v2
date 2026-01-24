@@ -7,7 +7,7 @@ ARCS is a comprehensive system designed to automate student registration for rem
 - **Automated Scheduling**: Matches failing students with available faculty and free time slots.
 - **AI-Powered Analysis**: Utilizes Google Gemini (Generative AI) for processing complex data and answering queries.
 - **Real-time Monitoring**: Provides visual feedback on API key rotation and generation status.
-- **Multi-format Support**: Process data from PDF, DOCX, XLSX, and CSV files.
+- **JSON Optimized**: Optimized for processing structured JSON datasets for students, marks, and timetables.
 - **Dynamic Logic**: Customizable passing thresholds and constraint handling.
 
 ## 🛠️ Setup & Installation
@@ -73,9 +73,6 @@ python merge_schedules_and_maps.py
 - `streamlit`: Web interface.
 - `pandas`: Data manipulation.
 - `google-generativeai`: Gemini API integration.
-- `python-docx`: Word file processing.
-- `PyPDF2`: PDF file processing.
-- `openpyxl`: Excel file support.
 - `python-dotenv`: Environment variable management.
 
 ---
